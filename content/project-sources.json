@@ -1699,5 +1699,32 @@
     },
     "verification": "Official prerelease metadata read anonymously; direct ZIP downloaded anonymously, byte count and SHA-256 matched, all ZIP CRC tests passed. Included browser manifest confirms version 0.4.4. Native app checks remain attributed to the development review, not rerun in this cloud executor.",
     "scope": "Public binary distribution only; application source stays private. Real third-party AI webpage send/receive remains unverified. Manual catalog update prevents probing or exposing the private source repository."
+  },
+  "qingyuR146PublicPreview": {
+    "id": "qingyu",
+    "date": "2026-11-26",
+    "version": "0.3.146",
+    "repository": "https://github.com/NOXEVYR/qingyu-releases",
+    "release": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v0.3.146-preview",
+    "commit": "ab490281dc6e853307a23d6323dc27644564cc84",
+    "download": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v0.3.146-preview/Qingyu-R146-win-x64.zip",
+    "bytes": 12807752,
+    "sha256": "d21cc9a5a1a68fd1f4bb3f60ca7681fca136324f0840cc1ccb256d9eeaeb5a95",
+    "screenshots": [
+      {
+        "local": "assets/previews/qingyu-menu-81301fdb36ee.png",
+        "source": "https://github.com/NOXEVYR/qingyu-releases/blob/ab490281dc6e853307a23d6323dc27644564cc84/images/qingyu-menu.png",
+        "caption": "轻域 R146 · 实际 WPF 菜单，隔离示例数据与原创背景。"
+      },
+      {
+        "local": "assets/previews/qingyu-console-16fe8aad0643.png",
+        "source": "https://github.com/NOXEVYR/qingyu-releases/blob/ab490281dc6e853307a23d6323dc27644564cc84/images/qingyu-console.png",
+        "caption": "轻域 R146 · 控制台内建搜索入口，使用隔离示例目录。"
+      }
+    ],
+    "icon": {
+      "local": "assets/icons/qingyu-27ce5cc6a93c.png",
+      "source": "Qingyu R146 application icon; PNG frame from the application ICO."
+    }
   }
 }

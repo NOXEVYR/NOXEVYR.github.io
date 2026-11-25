@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-14",
+  "checkedAt": "2026-11-24",
   "projects": [
     {
       "id": "yingxu",
@@ -718,6 +718,88 @@
       "releaseSync": "manual",
       "documentationUrl": "https://github.com/NOXEVYR/zhiqun-releases#readme",
       "releaseNotesUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.4.15-preview"
+    },
+    {
+      "id": "qingyu",
+      "name": "轻域",
+      "english": "Qingyu",
+      "aliases": [
+        "轻域桌面",
+        "桌面挂件"
+      ],
+      "category": "tools",
+      "label": "桌面工作区",
+      "version": "0.3.146",
+      "status": "预览版",
+      "symbol": "QY",
+      "color": "blue",
+      "icon": "assets/icons/qingyu-27ce5cc6a93c.png",
+      "description": "在原来的 Windows 桌面放置挂件，用快捷键呼出菜单、查找本机文件，或切换一组工作窗口。",
+      "details": "轻域在托盘常驻。你可以把便签、天气和频谱放在桌面，也可以只在呼出菜单时显示。一项工作用到的资料、编辑器和预览窗口可以编为一组。",
+      "features": [
+        "按自定义热键展开多级菜单",
+        "按文件名搜索固定盘，打开或定位结果",
+        "独立挂件与窗口分组联动"
+      ],
+      "platform": "Windows",
+      "requirements": "Windows 11 22H2 或更高版本，x64，.NET 8 桌面运行时。解压到可写目录后启动。",
+      "downloads": [
+        {
+          "label": "Windows x64 · R146 预览版",
+          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v0.3.146-preview/Qingyu-R146-win-x64.zip",
+          "channel": "preview"
+        }
+      ],
+      "downloadNote": "R146 公开预览版，ZIP 约 12.2 MiB。解压后运行「轻域 R146.exe」。",
+      "introductionUrl": "projects/qingyu.html",
+      "date": "2026-11-26",
+      "update": "发布 R146，加入可暂停的固定盘名称索引，改进菜单回焦、挂件布局和窗口组恢复。",
+      "introduction": {
+        "eyebrow": "Windows · 桌面工作区",
+        "capabilitiesTitle": "在常用窗口之间工作",
+        "previewNote": "截图来自 R146 实际界面，使用示例数据和原创背景。",
+        "sections": [
+          {
+            "title": "桌面上只留需要的挂件",
+            "body": "单独拖动、锁定或隐藏挂件，关闭编辑器后继续使用。布局可保存在预设中，也可切换到独立工作区。"
+          },
+          {
+            "title": "从菜单进入，从搜索直达",
+            "body": "用快捷键逐层展开菜单。输入文件名时看到收录进度，Enter 打开，Ctrl+Enter 在资源管理器中定位。"
+          },
+          {
+            "title": "一次切换整组窗口",
+            "body": "分组保存资料、编辑器和预览窗口。需要时整组前置、最小化或恢复，也可开启联动拖动。"
+          }
+        ],
+        "notes": [
+          "公开仓库存放下载包、使用说明及第三方组件声明。",
+          "首次实际搜索时开始索引本机固定盘，可暂停或继续。"
+        ]
+      },
+      "screenshots": [
+        {
+          "src": "assets/previews/qingyu-menu-81301fdb36ee.png",
+          "label": "桌面三级呼出菜单",
+          "caption": "轻域 R146 · 实际 WPF 菜单，隔离示例数据与原创背景。",
+          "version": "0.3.146",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "src": "assets/previews/qingyu-console-16fe8aad0643.png",
+          "label": "控制台 · 应用与搜索",
+          "caption": "轻域 R146 · 控制台内建搜索入口，使用隔离示例目录。",
+          "version": "0.3.146",
+          "width": 1100,
+          "height": 760
+        }
+      ],
+      "previewVersion": "0.3.146",
+      "closedSource": true,
+      "releaseSync": "manual",
+      "documentationUrl": "https://github.com/NOXEVYR/qingyu-releases#readme",
+      "releaseNotesUrl": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v0.3.146-preview"
     }
   ],
   "reviewedAt": "2026-09-27"
