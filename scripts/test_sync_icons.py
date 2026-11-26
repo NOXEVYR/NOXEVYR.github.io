@@ -1,6 +1,7 @@
 import importlib.util
 import io
 import json
+import hashlib
 from pathlib import Path
 import tempfile
 import unittest
@@ -73,6 +74,36 @@ class IconSyncTests(unittest.TestCase):
                 icons.sync_icons(root, fetch)
             self.assertEqual((root / 'content/projects.json').read_bytes(), before)
             self.assertFalse((root / 'public').exists())
+
+    def test_reviewed_brand_uses_original_vector_during_release_sync(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = self.fixture(folder)
+            raw = b'<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512"/>'
+            digest = hashlib.sha256(raw).hexdigest()
+            icon = f'assets/icons/one-{digest[:12]}.svg'
+            asset = root / 'public' / icon
+            asset.parent.mkdir(parents=True)
+            asset.write_bytes(raw)
+            sources = root / 'content/icon-sources.json'
+            items = json.loads(sources.read_text())
+            items['one'] = {'brandAsset': {'sha256': digest}}
+            sources.write_text(json.dumps(items))
+            fetched = []
+
+            def fetch(repo, path):
+                fetched.append((repo, path))
+                return image_bytes('red')
+
+            icons.sync_icons(root, fetch)
+            catalog = root / 'content/projects.json'
+            saved = catalog.read_bytes()
+            self.assertEqual(json.loads(saved)['projects'][0]['icon'], icon)
+            self.assertEqual(asset.read_bytes(), raw)
+            self.assertEqual(fetched, [('two', 'brand.png')])
+            asset.write_bytes(b'changed')
+            with self.assertRaisesRegex(ValueError, 'brand icon'):
+                icons.sync_icons(root, fetch)
+            self.assertEqual(catalog.read_bytes(), saved)
 
     def test_changed_art_gets_new_url_and_unchanged_art_is_stable(self):
         with tempfile.TemporaryDirectory() as folder:

@@ -1770,5 +1770,33 @@
     ],
     "preservation": "All non-FrameWeave catalog entries match the deployed data.js?v=0d2f8dc003eb snapshot. Historical v0.11.1 screenshots retain their version and are explicitly labeled historical.",
     "sync": "Use [catalog-only] in the targeted website commit. Scheduled sync keeps the exact official uploaded stable PrismCanvas Windows ZIP when present, otherwise the release page; icons continue to follow assets/frameweave.ico on the main branch."
+  },
+  "prismCanvas0119ArtworkReview": {
+    "id": "frameweave",
+    "version": "0.11.9",
+    "reviewedAt": "2026-11-26",
+    "release": "https://github.com/NOXEVYR/frameweave/releases/tag/v0.11.9",
+    "download": "https://github.com/NOXEVYR/frameweave/releases/download/v0.11.9/PrismCanvas-v0.11.9-Windows-x64.zip",
+    "icon": {
+      "websitePath": "assets/icons/frameweave-a9186c8b5e50.svg",
+      "bytes": 1288,
+      "sha256": "a9186c8b5e50d3eea07ea2fda14450e733bc2e5fc3f00ed9c769093a7de4a444",
+      "source": "https://github.com/NOXEVYR/frameweave/blob/b8d949e4357f15b97105843c30ea30fea658178b/assets/frameweave.svg",
+      "sourceBytesPreserved": true
+    },
+    "canvasPreview": {
+      "src": "assets/previews/frameweave-canvas-0119-038c0bc15642.png",
+      "label": "画布工作区",
+      "caption": "棱光 0.11.9 · 短波电台海报示例画布，产品原片与封面文案通过两个输入连接到排版工作流，右侧显示海报结果。",
+      "version": "0.11.9",
+      "width": 2452,
+      "height": 1425,
+      "bytes": 608236,
+      "sha256": "038c0bc156421f7fc73498f71a96c817c75418858acc2f591546a53d929b4f1b",
+      "source": "PrismCanvas 0.11.9 desktop build in an isolated workspace. Four canvas nodes and three connections, original Blender radio render, poster lettering produced by the isolated ComfyUI workflow."
+    },
+    "releaseCommit": "550ecb2a73f8229b821acd1c39792912f1ec7aa6",
+    "packageBytes": 12279319,
+    "packageSha256": "ba7edf327ea000fa0403a9af0c2dac78ffd52c370cc7e348ddad850080ab5ffd"
   }
 }

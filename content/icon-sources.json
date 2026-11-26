@@ -7,7 +7,10 @@
     "note": "曜核当前公开金色眼形品牌；与应用仓库同步，不再引用网站内旧的固定图标副本。"
   },
   "frameweave": {
-    "path": "assets/frameweave.ico"
+    "brandAsset": {
+      "sha256": "a9186c8b5e50d3eea07ea2fda14450e733bc2e5fc3f00ed9c769093a7de4a444",
+      "source": "https://github.com/NOXEVYR/frameweave/blob/b8d949e4357f15b97105843c30ea30fea658178b/assets/frameweave.svg"
+    }
   },
   "proxy-switch": {
     "path": "assets/FlowSwitch.ico"

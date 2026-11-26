@@ -57,6 +57,17 @@ def sync_icons(root=ROOT, fetch=download_icon):
         if not re.fullmatch(r"[a-z0-9-]+", key):
             raise ValueError("Invalid project id")
         source = sources[key]
+        if "brandAsset" in source:
+            asset = source["brandAsset"]
+            digest = asset["sha256"]
+            if not re.fullmatch(r"[a-f0-9]{64}", digest):
+                raise ValueError(f"{key}: invalid brand icon checksum")
+            relative = f"assets/icons/{key}-{digest[:12]}.svg"
+            raw = (root / "public" / relative).read_bytes()
+            if hashlib.sha256(raw).hexdigest() != digest:
+                raise ValueError(f"{key}: brand icon does not match the registered artwork")
+            project["icon"] = relative
+            continue
         raw = png_bytes(fetch(source.get("repo", key), source["path"]))
         digest = hashlib.sha256(raw).hexdigest()[:12]
         relative = f"assets/icons/{key}-{digest}.png"

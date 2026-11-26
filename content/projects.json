@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-24",
+  "checkedAt": "2026-11-26",
   "projects": [
     {
       "id": "yingxu",
@@ -110,7 +110,7 @@
       "english": "PrismCanvas",
       "category": "creative",
       "label": "创作与管理",
-      "version": "0.11.8",
+      "version": "0.11.9",
       "status": "已发布",
       "symbol": "FW",
       "color": "violet",
@@ -124,25 +124,33 @@
       ],
       "platform": "Windows",
       "requirements": "Windows x64，独立桌面窗口需要 .NET 8 桌面运行时（x64）和 Microsoft Edge WebView2 Runtime。便携包自带客户端 Python 运行环境。生成需已有可用的本地 ComfyUI、兼容扩展节点与模型；客户端不包含模型权重、PyTorch 或 CUDA。",
-      "image": "assets/previews/frameweave-workflow-0118-2e99a2aab9bc.png",
-      "imageNote": "棱光 0.11.8 · 视频工作流与示例模型选择（打包 EXE 页面、隔离专用夹具，未提交生成）",
+      "image": "assets/previews/frameweave-canvas-0119-038c0bc15642.png",
+      "imageNote": "棱光 0.11.9 · 短波电台海报示例画布，产品原片与封面文案通过两个输入连接到排版工作流，右侧显示海报结果。",
       "downloads": [
         {
-          "label": "Windows x64 · 0.11.8 ZIP",
-          "url": "https://github.com/NOXEVYR/frameweave/releases/download/v0.11.8/PrismCanvas-v0.11.8-Windows-x64.zip",
+          "label": "Windows x64 · 0.11.9 ZIP",
+          "url": "https://github.com/NOXEVYR/frameweave/releases/download/v0.11.9/PrismCanvas-v0.11.9-Windows-x64.zip",
           "channel": "stable"
         }
       ],
       "sync": "stable",
-      "update": "0.11.8 采用独立 Windows 窗口，优化画布管理与内部工作流编辑；外盒参数、命名端口和连线在明确应用后同步。",
+      "update": "0.11.9 恢复应用原版棱光图标，Windows 任务栏使用独立的透明图标。",
       "date": "2026-11-26",
       "type": "software",
-      "icon": "assets/icons/frameweave-2451e365a3ef.png",
+      "icon": "assets/icons/frameweave-a9186c8b5e50.svg",
       "aliases": [
         "帧织",
         "FrameWeave"
       ],
       "screenshots": [
+        {
+          "src": "assets/previews/frameweave-canvas-0119-038c0bc15642.png",
+          "label": "画布工作区",
+          "caption": "棱光 0.11.9 · 短波电台海报示例画布，产品原片与封面文案通过两个输入连接到排版工作流，右侧显示海报结果。",
+          "version": "0.11.9",
+          "width": 2452,
+          "height": 1425
+        },
         {
           "src": "assets/previews/frameweave-workflow-0118-2e99a2aab9bc.png",
           "label": "视频工作流与模型选择",
@@ -177,18 +185,18 @@
         }
       ],
       "featuredHeadline": "进入内部调整节点，在外盒组织创作。",
-      "previewVersion": "0.11.8",
-      "imageWidth": 1482,
-      "imageHeight": 884,
-      "sourceUrl": "https://github.com/NOXEVYR/frameweave/tree/v0.11.8",
-      "documentationUrl": "https://github.com/NOXEVYR/frameweave/blob/v0.11.8/README.md",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/frameweave/releases/tag/v0.11.8",
-      "downloadNote": "0.11.8 Windows x64 稳定便携包。完整解压后运行 PrismCanvas.exe。内部工作流编辑依赖对应 ComfyUI 前端和节点；生成前仍需校验模型、素材及当前环境。截图使用隔离示例数据，未提交生成。",
+      "previewVersion": "0.11.9",
+      "imageWidth": 2452,
+      "imageHeight": 1425,
+      "sourceUrl": "https://github.com/NOXEVYR/frameweave/tree/v0.11.9",
+      "documentationUrl": "https://github.com/NOXEVYR/frameweave/blob/v0.11.9/README.md",
+      "releaseNotesUrl": "https://github.com/NOXEVYR/frameweave/releases/tag/v0.11.9",
+      "downloadNote": "完整解压 Windows x64 便携包后运行 PrismCanvas.exe。生成需要本机 ComfyUI 中对应的节点和模型。",
       "introductionUrl": "projects/frameweave.html",
       "introduction": {
         "eyebrow": "Windows · 本地 AI 创作画布",
         "capabilitiesTitle": "从内部工作流到外层画布",
-        "previewNote": "0.11.8 图片来自隔离演示与接口验收页面，不包含个人工作站内容；0.11.1 图片保留为历史界面。",
+        "previewNote": "首图为 0.11.9 的示例画布，可打开原图查看节点与连线。其余图片标有拍摄版本。",
         "sections": [
           {
             "title": "在外盒连接创作步骤",
