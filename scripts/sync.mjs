@@ -5,6 +5,7 @@ import {syncEnvAnchor} from './sync-envanchor.mjs';
 import {syncAIHubCandidate} from './sync-aihub.mjs';
 import {syncYingXu} from './sync-yingxu.mjs';
 import {syncPublishedProjects} from './sync-policy.mjs';
+import {releaseDownloadUrl} from './sync-frameweave.mjs';
 const path=new URL('../content/projects.json',import.meta.url);
 const data=JSON.parse(await readFile(path,'utf8'));
 const headers={'User-Agent':'noxevyr-personal-site','Accept':'application/vnd.github+json'};
@@ -75,7 +76,7 @@ await syncPublishedProjects(data.projects,async p=>{try{
    if(old>=0)extras.splice(old,1);
    extras.push({label:`Chrome / Edge 扩展 ${v}`,url:extension.browser_download_url,channel:'extension'});
   }
-  p.downloads=[{label:`Windows ${v}`,url:newest.html_url,channel:preview(newest)?'preview':'stable'},...extras];
+  p.downloads=[{label:`Windows ${v}`,url:releaseDownloadUrl(p.id,newest,v),channel:preview(newest)?'preview':'stable'},...extras];
   if(changed)p.update=summary(newest);
  }
  if(['yingxu','proxy-switch'].includes(p.id)){

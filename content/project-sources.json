@@ -1726,5 +1726,49 @@
       "local": "assets/icons/qingyu-27ce5cc6a93c.png",
       "source": "Qingyu R146 application icon; PNG frame from the application ICO."
     }
+  },
+  "prismCanvas0118ReleaseReview": {
+    "id": "frameweave",
+    "reviewedAt": "2026-11-26",
+    "version": "0.11.8",
+    "channel": "stable",
+    "release": "https://github.com/NOXEVYR/frameweave/releases/tag/v0.11.8",
+    "download": "https://github.com/NOXEVYR/frameweave/releases/download/v0.11.8/PrismCanvas-v0.11.8-Windows-x64.zip",
+    "publicationVerification": "The four public release assets were downloaded and verified. The 0.11.7 updater staged the 0.11.8 Windows package from the public update feed.",
+    "packageBytes": 12185722,
+    "packageSha256": "2b22483017953298d838aa9ca7e6f179f2f7d42c4e96e607f25778b35bee672e",
+    "releaseCommit": "f3fcf56ec826ca308e392d3d3c28825b393cd7ec",
+    "icon": {
+      "path": "assets/icons/frameweave-2451e365a3ef.png",
+      "bytes": 12690,
+      "sha256": "2451e365a3ef68ba2f5639f369231629854392ca17f17a926eb820d6cfd70de7",
+      "width": 256,
+      "height": 256,
+      "source": "assets/frameweave.ico from the v0.11.8 application source; largest PNG frame using the existing website decoder."
+    },
+    "screenshots": [
+      {
+        "path": "assets/previews/frameweave-workflow-0118-2e99a2aab9bc.png",
+        "bytes": 154096,
+        "sha256": "2e99a2aab9bcb467e7cd058a1e7d797492c4e02940a5081352951b0d6ffff1cf",
+        "width": 1482,
+        "height": 884,
+        "version": "0.11.8",
+        "caption": "棱光 0.11.8 · 视频工作流与示例模型选择（打包 EXE 页面、隔离专用夹具，未提交生成）",
+        "method": "Actual packaged EXE page with the dedicated synthetic video workflow and Demo-Video-B fixture; no personal workspaces or generation results."
+      },
+      {
+        "path": "assets/previews/frameweave-interface-0118-3e7610024f1e.png",
+        "bytes": 130705,
+        "sha256": "3e7610024f1e51efb3ae940c88546ee69ea0f7843a200783c6ad6cef2205099a",
+        "width": 1422,
+        "height": 904,
+        "version": "0.11.8",
+        "caption": "棱光 0.11.8 · 外层接口配置（隔离合成工作流、浏览器验收，未提交生成）",
+        "method": "Real temporary App HTTP and headless Chrome interface dialog; synthetic node classes and prompts; zero generation submissions."
+      }
+    ],
+    "preservation": "All non-FrameWeave catalog entries match the deployed data.js?v=0d2f8dc003eb snapshot. Historical v0.11.1 screenshots retain their version and are explicitly labeled historical.",
+    "sync": "Use [catalog-only] in the targeted website commit. Scheduled sync keeps the exact official uploaded stable PrismCanvas Windows ZIP when present, otherwise the release page; icons continue to follow assets/frameweave.ico on the main branch."
   }
 }

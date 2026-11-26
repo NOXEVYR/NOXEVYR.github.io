@@ -110,60 +110,105 @@
       "english": "PrismCanvas",
       "category": "creative",
       "label": "创作与管理",
-      "version": "0.11.1",
+      "version": "0.11.8",
       "status": "已发布",
       "symbol": "FW",
       "color": "violet",
-      "description": "在同一张画布组织提示词、参考素材与生成任务，连接本地 AI 完成图片和视频创作。",
-      "details": "连接已有本地 ComfyUI，在无限画布上编排提示词、参考图、生成节点与结果。提供工作流包、环境与依赖检查，以及可供同机 AI 客户端调用的 MCP 接口。",
+      "description": "在画布连接提示词、图片、音频与视频，进入内部工作流调整节点，让外盒同步所需参数与端口。",
+      "details": "棱光把提示词、参考素材、工作流和结果放进同一张画布。你可以进入 ComfyUI 内部工作流调整节点，再把需要的输入、输出与参数映射到外盒。独立图片、视频和音频工作台也可复用工作流；本地模型与节点继续使用已有的 ComfyUI 环境。",
       "features": [
-        "无限画布与图片 / 视频生成节点",
-        "工作流包、任务历史与参数复用",
-        "本地 ComfyUI 环境及依赖检查",
-        "AI 接入与 14 个 MCP 工具"
+        "独立 Windows 桌面窗口与画布管理",
+        "提示词、图片、音频、视频的命名输入与输出",
+        "内部节点编辑与外盒参数、端口同步",
+        "工作流包、任务历史、配置复用与 MCP 接入"
       ],
       "platform": "Windows",
-      "requirements": "Windows x64 便携包无需另装 Python，使用系统 Edge 或默认浏览器。生成需已有可用本地 ComfyUI、兼容节点与模型；客户端不包含模型、PyTorch 或 CUDA。",
-      "image": "assets/previews/frameweave-aa097560c636.webp",
-      "imageNote": "棱光 0.11.1 · 工作流画布（示例项目，引擎未连接，结果未生成）",
+      "requirements": "Windows x64，独立桌面窗口需要 .NET 8 桌面运行时（x64）和 Microsoft Edge WebView2 Runtime。便携包自带客户端 Python 运行环境。生成需已有可用的本地 ComfyUI、兼容扩展节点与模型；客户端不包含模型权重、PyTorch 或 CUDA。",
+      "image": "assets/previews/frameweave-workflow-0118-2e99a2aab9bc.png",
+      "imageNote": "棱光 0.11.8 · 视频工作流与示例模型选择（打包 EXE 页面、隔离专用夹具，未提交生成）",
       "downloads": [
         {
-          "label": "Windows 0.11.1",
-          "url": "https://github.com/NOXEVYR/frameweave/releases/tag/v0.11.1",
+          "label": "Windows x64 · 0.11.8 ZIP",
+          "url": "https://github.com/NOXEVYR/frameweave/releases/download/v0.11.8/PrismCanvas-v0.11.8-Windows-x64.zip",
           "channel": "stable"
         }
       ],
       "sync": "stable",
-      "update": "棱光 0.11.1 已提供完整 Release 下载，包含 Windows 程序、公开源码与校验文件。",
-      "date": "2026-09-27",
+      "update": "0.11.8 采用独立 Windows 窗口，优化画布管理与内部工作流编辑；外盒参数、命名端口和连线在明确应用后同步。",
+      "date": "2026-11-26",
       "type": "software",
-      "icon": "assets/icons/frameweave-9f9e28aa426d.png",
+      "icon": "assets/icons/frameweave-2451e365a3ef.png",
       "aliases": [
         "帧织",
         "FrameWeave"
       ],
       "screenshots": [
         {
+          "src": "assets/previews/frameweave-workflow-0118-2e99a2aab9bc.png",
+          "label": "视频工作流与模型选择",
+          "caption": "棱光 0.11.8 · 视频工作流与示例模型选择（打包 EXE 页面、隔离专用夹具，未提交生成）",
+          "version": "0.11.8",
+          "width": 1482,
+          "height": 884
+        },
+        {
+          "src": "assets/previews/frameweave-interface-0118-3e7610024f1e.png",
+          "label": "内部节点替换与外层接口确认",
+          "caption": "棱光 0.11.8 · 外层接口配置（隔离合成工作流、浏览器验收，未提交生成）",
+          "version": "0.11.8",
+          "width": 1422,
+          "height": 904
+        },
+        {
           "src": "assets/previews/frameweave-aa097560c636.webp",
-          "label": "工作流画布",
-          "caption": "棱光 0.11.1 · 工作流画布（示例项目，引擎未连接，结果未生成）",
+          "label": "历史界面 · 工作流画布",
+          "caption": "棱光 0.11.1 · 历史界面 · 工作流画布（示例项目，引擎未连接，结果未生成）",
           "version": "0.11.1",
           "width": 1600,
           "height": 1000
         },
         {
           "src": "assets/previews/frameweave-ad79f9387a8c.webp",
-          "label": "视频工作台",
-          "caption": "棱光 0.11.1 · 视频工作台（示例提示与参数，未提交生成）",
+          "label": "历史界面 · 视频工作台",
+          "caption": "棱光 0.11.1 · 历史界面 · 视频工作台（示例提示与参数，未提交生成）",
           "version": "0.11.1",
           "width": 1600,
           "height": 1000
         }
       ],
-      "featuredHeadline": "把提示词、参考素材与生成任务放进同一张画布。",
-      "previewVersion": "0.11.1",
-      "imageWidth": 1600,
-      "imageHeight": 1000
+      "featuredHeadline": "进入内部调整节点，在外盒组织创作。",
+      "previewVersion": "0.11.8",
+      "imageWidth": 1482,
+      "imageHeight": 884,
+      "sourceUrl": "https://github.com/NOXEVYR/frameweave/tree/v0.11.8",
+      "documentationUrl": "https://github.com/NOXEVYR/frameweave/blob/v0.11.8/README.md",
+      "releaseNotesUrl": "https://github.com/NOXEVYR/frameweave/releases/tag/v0.11.8",
+      "downloadNote": "0.11.8 Windows x64 稳定便携包。完整解压后运行 PrismCanvas.exe。内部工作流编辑依赖对应 ComfyUI 前端和节点；生成前仍需校验模型、素材及当前环境。截图使用隔离示例数据，未提交生成。",
+      "introductionUrl": "projects/frameweave.html",
+      "introduction": {
+        "eyebrow": "Windows · 本地 AI 创作画布",
+        "capabilitiesTitle": "从内部工作流到外层画布",
+        "previewNote": "0.11.8 图片来自隔离演示与接口验收页面，不包含个人工作站内容；0.11.1 图片保留为历史界面。",
+        "sections": [
+          {
+            "title": "在外盒连接创作步骤",
+            "body": "把提示词与图片、音频、视频素材接到命名端口，按工作流组织输入和结果。进入生成前检查当前图与素材。"
+          },
+          {
+            "title": "进入内部调整节点",
+            "body": "使用所选 ComfyUI 的原生编辑器调整内部节点、参数和连线，再选择哪些输入、输出与参数暴露到外盒。节点被替换或删除时明确重绑或解除，参数冲突逐项选择。"
+          },
+          {
+            "title": "保存并复用已确认的设置",
+            "body": "管理工作流包、画布配置与任务历史，在画布和独立工作台继续编辑。导入与编辑不会自动开始生成，已有模型和后端继续共享。"
+          }
+        ],
+        "notes": [
+          "独立 Windows 窗口使用 WebView2，内部工作流仍连接用户已有的本地 ComfyUI。",
+          "节点、模型、素材和参数的检查分别进行；接口验收不代表任意模型已完成真实 GPU 生成。",
+          "兼容 FrameWeave 包、API 与既有工作流标识；历史浏览器草稿请先导出后再迁移。"
+        ]
+      }
     },
     {
       "id": "proxy-switch",
