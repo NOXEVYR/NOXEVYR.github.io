@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-26",
   "projects": [
     {
       "id": "yingxu",
@@ -7,13 +7,15 @@
       "english": "YingXu",
       "category": "creative",
       "label": "创作与管理",
-      "version": "0.4.44",
+      "version": "0.4.45",
       "status": "已发布",
       "symbol": "YX",
       "color": "mint",
       "description": "围绕创作项目整理素材、文稿与分镜，让每个文件和制作进度都有归处。",
-      "details": "Windows 0.4.44 改进长文阅读位置保持；macOS 保持 0.4.37-mac.1。以作品为中心组织图片、视频、音乐和文稿，在多标签工作区编辑 Markdown、Word 普通正文与 XMind 思维导图，关联角色、场景、分镜和生成版本。支持文件夹导入、独立文档阅览、项目目录同步与迁移。0.4.37 双端同步视频右侧剪辑、标记与文件工具、单段范围时间轴、选段预览和浏览/聚焦布局，并支持按时间定位导出单个片段。macOS 0.4.37-mac.1 面向 Apple Silicon、macOS 14+，为未公证试用版；不支持受控逐帧检查或严格 FFV1 源帧导出。Windows 0.4.37 另有受控逐帧检查、严格源帧范围 FFV1 MKV/NUT 导出（仅视频、不含音频）和独立快速播放器底部控制条；MP4 重编码保留第一条音轨，快速复制受关键帧约束。",
+      "details": "Windows 0.4.45 支持画板新笔画粗细、颜色和线型调整，修复新建项目断线重试重复创建及视频播放器控件焦点。0.4.44 改进长文阅读位置保持；macOS 保持 0.4.37-mac.1。以作品为中心组织图片、视频、音乐和文稿，在多标签工作区编辑 Markdown、Word 普通正文与 XMind 思维导图，关联角色、场景、分镜和生成版本。支持文件夹导入、独立文档阅览、项目目录同步与迁移。0.4.37 双端同步视频右侧剪辑、标记与文件工具、单段范围时间轴、选段预览和浏览/聚焦布局，并支持按时间定位导出单个片段。macOS 0.4.37-mac.1 面向 Apple Silicon、macOS 14+，为未公证试用版；不支持受控逐帧检查或严格 FFV1 源帧导出。Windows 0.4.37 另有受控逐帧检查、严格源帧范围 FFV1 MKV/NUT 导出（仅视频、不含音频）和独立快速播放器底部控制条；MP4 重编码保留第一条音轨，快速复制受关键帧约束。",
       "features": [
+        "画板新笔画粗细、颜色和线型调整",
+        "新建项目断线重试不重复创建",
         "项目分类、文件夹导入与目录同步",
         "Markdown / Word 正文、多标签与 XMind 思维导图",
         "0.4.37 双端：视频右侧工具、单段范围时间轴、选段预览与浏览/聚焦布局",
@@ -25,8 +27,8 @@
       "imageNote": "映序 0.4.37 · Windows 原生 WebView 包内验收（隔离合成视频）",
       "downloads": [
         {
-          "label": "Windows 0.4.44 ZIP",
-          "url": "https://github.com/NOXEVYR/yingxu/releases/download/v0.4.44/YingXu-v0.4.44-Windows-x64.zip",
+          "label": "Windows 0.4.45 ZIP",
+          "url": "https://github.com/NOXEVYR/yingxu/releases/download/v0.4.45/YingXu-v0.4.45-Windows-x64.zip",
           "channel": "stable"
         },
         {
@@ -36,8 +38,8 @@
         }
       ],
       "sync": "platforms",
-      "update": "Windows 已更新至 0.4.44，改进长文阅读位置保持；macOS 保持 0.4.37-mac.1。0.4.37 双端同步视频右侧剪辑、标记与文件工具、单段范围时间轴、选段预览和浏览/聚焦布局，并支持按时间定位导出单个片段；Windows 另有受控逐帧、严格 FFV1 源帧导出及独立快速播放器底部控制条。",
-      "date": "2026-11-04",
+      "update": "Windows 0.4.45 支持画板自由画笔、实线、虚线、点线与粗细/颜色调整，修复新建项目断线重试重复创建和视频播放器逐帧/快进焦点；macOS 保持 0.4.37-mac.1。",
+      "date": "2026-11-30",
       "type": "software",
       "icon": "assets/icons/yingxu-2d29d6378951.png",
       "featuredHeadline": "让素材与文稿各就其位。",
@@ -62,9 +64,9 @@
       ],
       "imageWidth": 1440,
       "imageHeight": 878,
-      "sourceUrl": "https://github.com/NOXEVYR/yingxu/tree/46c0b7d64520e13ab2689ce68b8bb70d1f703e42",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/yingxu/releases/tag/v0.4.44",
-      "downloadNote": "Windows 0.4.44 已发布；以下 0.4.37 功能说明仍适用。Windows 0.4.37 独有受控逐帧检查、严格源帧范围 FFV1 MKV/NUT 导出（仅视频、不含音频）和独立快速播放器底部控制条；MP4 重编码保留第一条音轨，快速复制受关键帧约束。macOS 0.4.37-mac.1 是 Apple Silicon、macOS 14+ 未公证试用包，支持双端同步的视频工作区与单片段导出，但不支持受控逐帧检查或严格 FFV1 源帧导出。当前预览为 Windows 0.4.37 原生 WebView 包内的隔离合成视频验收图。"
+      "sourceUrl": "https://github.com/NOXEVYR/yingxu/tree/d359341df3d1912b5ad8408a3d02fb17296888ec",
+      "releaseNotesUrl": "https://github.com/NOXEVYR/yingxu/releases/tag/v0.4.45",
+      "downloadNote": "Windows 0.4.45 已发布完整包，本次无 macOS 或增量更新包；以下 0.4.37 功能说明仍适用。Windows 0.4.37 独有受控逐帧检查、严格源帧范围 FFV1 MKV/NUT 导出（仅视频、不含音频）和独立快速播放器底部控制条；MP4 重编码保留第一条音轨，快速复制受关键帧约束。macOS 0.4.37-mac.1 是 Apple Silicon、macOS 14+ 未公证试用包，支持双端同步的视频工作区与单片段导出，但不支持受控逐帧检查或严格 FFV1 源帧导出。当前预览为 Windows 0.4.37 原生 WebView 包内的隔离合成视频验收图。"
     },
     {
       "id": "ai-hub",
@@ -385,13 +387,14 @@
       "english": "Windows 桌面布局与外观工具",
       "category": "tools",
       "label": "系统与效率",
-      "version": "0.11.21-preview",
+      "version": "0.11.22-preview",
       "status": "预览版",
       "symbol": "CD",
       "color": "blue",
       "description": "预览任务栏、资源管理器与右键菜单的布局，管理自己的 Windows 桌面方案。",
-      "details": "Windows 11 布局与外观设置前端，支持方案大图、缩略卡片、六款皮肤、方案导入导出与独立开始菜单。0.11.21-preview 修复资源管理器 Win10 布局的导航初始化、旧窗口重建与开机自动加载流程；旧窗口经明确选择、身份和目录核对后重建，结果不确定时保留原窗口。预览和保存方案不会自动改变 Windows；独立开始菜单不接管 Win 键，尚不能完整替代 StartAllBack。",
+      "details": "Windows 11 布局与外观设置前端，支持方案大图、缩略卡片、六款皮肤、方案导入导出与独立开始菜单。0.11.22-preview 为已有验收记录的开机恢复增加有限重试，并改善运行中短暂扫描失败与故障状态诊断；0.11.21-preview 修复资源管理器 Win10 布局的导航初始化、旧窗口重建与开机自动加载流程；旧窗口经明确选择、身份和目录核对后重建，结果不确定时保留原窗口。预览和保存方案不会自动改变 Windows；独立开始菜单不接管 Win 键，尚不能完整替代 StartAllBack。",
       "features": [
+        "开机恢复有限重试与运行时扫描容错",
         "方案大图、缩略卡片与六款皮肤",
         "资源管理器 Win10 布局导航初始化修复",
         "核对窗口身份与目录后重建旧窗口",
@@ -401,17 +404,17 @@
       "requirements": "Windows 11 x64 与 .NET 8 Windows Desktop Runtime x64。完整解压前端 ZIP 并保留启动脚本，不能仅替换四个程序文件。公开前端包不含第三方增强引擎、模组 DLL 和自启服务宿主，不能作为完整增强安装器；前端升级不会自动替换已有原生组件。",
       "downloads": [
         {
-          "label": "Windows 0.11.21-preview",
-          "url": "https://github.com/NOXEVYR/classicdesk/releases/tag/v0.11.21-preview",
+          "label": "Windows 0.11.22-preview",
+          "url": "https://github.com/NOXEVYR/classicdesk/releases/tag/v0.11.22-preview",
           "channel": "preview"
         }
       ],
       "sync": "manual",
-      "update": "0.11.21-preview 修复 Win10 布局导航初始化、旧窗口重建和开机自动加载；提供完整前端与公开源码包，保留稳定通道。",
-      "date": "2026-10-25",
+      "update": "0.11.22-preview 改善开机恢复、短暂扫描失败的容错和诊断。提供独立前端包及匹配既有安装的宿主升级包；未切换稳定通道。",
+      "date": "2026-12-13",
       "type": "software",
       "icon": "assets/icons/classicdesk-4a2feca24709.png",
-      "downloadNote": "0.11.21-preview 提供完整前端与公开源码 ZIP，不含完整增强运行组件，不切换稳定通道。发行记录包含指定 Windows 11 构建上的窗口重建、导航和开机自动加载验收，不代表全部系统构建或长期稳定性。以下截图仍为 0.11.20-preview 的历史合成方案离屏演示，未应用 Windows。",
+      "downloadNote": "0.11.22-preview 提供完整前端与公开源码 ZIP、独立宿主升级包。前端更新不会替换开机服务；宿主需按发行指南针对匹配的既有安装升级并完成本机冷启动验收，不含第三方增强运行时。以下截图仍为 0.11.20-preview 历史合成方案离屏演示，未应用 Windows。",
       "screenshots": [
         {
           "src": "assets/previews/classicdesk-4df31af7817f.png",
@@ -435,9 +438,9 @@
       "imageWidth": 1080,
       "imageHeight": 820,
       "previewVersion": "0.11.20-preview",
-      "sourceUrl": "https://github.com/NOXEVYR/classicdesk/tree/23a3242d1eea364fc2c3faf191d784808db083ee",
-      "documentationUrl": "https://github.com/NOXEVYR/classicdesk/blob/23a3242d1eea364fc2c3faf191d784808db083ee/README.md",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/classicdesk/releases/tag/v0.11.21-preview"
+      "sourceUrl": "https://github.com/NOXEVYR/classicdesk/tree/0f808aee75dacb1cead555520c883c638f3ca681",
+      "documentationUrl": "https://github.com/NOXEVYR/classicdesk/blob/0f808aee75dacb1cead555520c883c638f3ca681/README.md",
+      "releaseNotesUrl": "https://github.com/NOXEVYR/classicdesk/releases/tag/v0.11.22-preview"
     },
     {
       "id": "env-anchor",

@@ -1798,5 +1798,31 @@
     "releaseCommit": "550ecb2a73f8229b821acd1c39792912f1ec7aa6",
     "packageBytes": 12279319,
     "packageSha256": "ba7edf327ea000fa0403a9af0c2dac78ffd52c370cc7e348ddad850080ab5ffd"
+  },
+  "publicReleaseReview20261226": {
+    "checkedAt": "2026-12-26",
+    "scope": "Align tracked catalog with already published release versions and source references. Preserve preview/stable and private source boundaries; screenshots and unrelated project entries unchanged.",
+    "projects": [
+      {
+        "id": "yingxu",
+        "version": "0.4.45",
+        "releaseUrl": "https://github.com/NOXEVYR/yingxu/releases/tag/v0.4.45",
+        "sourceCommit": "d359341df3d1912b5ad8408a3d02fb17296888ec",
+        "package": "https://github.com/NOXEVYR/yingxu/releases/download/v0.4.45/YingXu-v0.4.45-Windows-x64.zip",
+        "bytes": 531305954,
+        "sha256": "14e924b4a5d05fb92273f743793fe9ca2993ea4aeff6c67c99a6eebcf2a240cc",
+        "verification": "Public release/tag metadata and published release notes checked; no new full archive or native acceptance claimed. Existing macOS trial and historical screenshots preserved."
+      },
+      {
+        "id": "classicdesk",
+        "version": "0.11.22-preview",
+        "releaseUrl": "https://github.com/NOXEVYR/classicdesk/releases/tag/v0.11.22-preview",
+        "sourceCommit": "0f808aee75dacb1cead555520c883c638f3ca681",
+        "package": "https://github.com/NOXEVYR/classicdesk/releases/download/v0.11.22-preview/ClassicDesk-0.11.22-preview-windows-x64.zip",
+        "bytes": 7269984,
+        "sha256": "d8d3ed6334f325322c5899fed1e5118f7278aa9a4607a0916ceb6e774495a744",
+        "verification": "Public release/tag metadata and release notes checked; local front-end archive checksum and package manifest verified. Host migration and cold boot acceptance not asserted; historical preview images preserved."
+      }
+    ]
   }
 }
