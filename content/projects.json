@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "projects": [
     {
       "id": "yingxu",
@@ -74,37 +74,37 @@
       "english": "本地 AI 资产与协作工作台",
       "category": "creative",
       "label": "创作与管理",
-      "version": "2.13.11",
+      "version": "2.14.0",
       "status": "已发布",
       "symbol": "AH",
       "color": "blue",
-      "description": "管理本地模型与创作资源，连接工作端、协作任务、分类报告和经审核的共享记忆。",
-      "details": "曜核（原 AI Hub）管理模型、LoRA、工作流与出图库，并把工作区、工作端、派单、报告和共享记忆串起来。支持任务持久去重与原号恢复、资源租约恢复、记忆审核和临时资源收尾；返回页面可保留派发草稿。各工作端仍需实际接入并主动提交报告，登记能力不代表真实模型或跨电脑业务已经验收。",
+      "description": "管理本地模型与素材，按项目、文件或对话找回工作进度，整理交接单。",
+      "details": "曜核（原 AI Hub）把模型、LoRA、工作流和出图库放在同一工作台。按 Ctrl + Shift + K 搜索项目、会话和文件，反查相关对话，预览交接单。只有明确共享的当前版本可供已接入的 AI 检索。新安装会自动选择空闲端口，保留已有端口设置，可与智群同时运行。",
       "features": [
-        "模型、素材、Skill 与接口管理",
-        "工作区、工作端与可恢复协作任务",
-        "分类报告与审核后共享记忆",
-        "临时资源归属、租约与收尾记录"
+        "跨工具检索与文件反查",
+        "交接单预览与共享复核",
+        "模型只读诊断与素材管理",
+        "任务、分类报告与审核后共享记忆"
       ],
       "platform": "Windows",
       "requirements": "Windows x64、.NET Framework 4.8+、Python 3.9+ 与 Microsoft Edge WebView2 Runtime。MCP 适配器需 Python 3.10+，配置助手需 Python 3.11+。包内不含 Python、WebView2 Runtime 或模型权重。",
       "downloads": [
         {
-          "label": "Windows 2.13.11",
-          "url": "https://github.com/NOXEVYR/ai-hub/releases/tag/v2.13.11",
+          "label": "Windows 2.14.0",
+          "url": "https://github.com/NOXEVYR/ai-hub/releases/tag/v2.14.0",
           "channel": "stable"
         }
       ],
       "sync": "stable",
-      "update": "修复派单重复与原号恢复、资源租约恢复、返回草稿和冷启动连接；完善新工作区、分类报告、审核记忆与素材管理流程。",
-      "date": "2026-10-02",
+      "update": "新增工作接续、文件反查和模型只读诊断。首次启动自动选择空闲端口，修复端口冲突后无法从托盘退出的问题。",
+      "date": "2026-12-27",
       "type": "software",
       "icon": "assets/icons/ai-hub-1f88dcbf474a.png",
       "aliases": [
         "AI Hub",
         "AIHub"
       ],
-      "downloadNote": "曜核是原 AI Hub 优化改名后的当前版本；2.13.11 已正式发布，旧版仅作历史存档。各 Harness 的真实接入与模型运行需分别验证。"
+      "downloadNote": "完整解压后运行 AI Hub.exe。升级前请备份数据并从托盘退出旧版曜核。若指定端口已被占用，可修改本目录的端口设置，无需关闭其他程序。"
     },
     {
       "id": "frameweave",

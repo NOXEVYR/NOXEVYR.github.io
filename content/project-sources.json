@@ -1824,5 +1824,27 @@
         "verification": "Public release/tag metadata and release notes checked; local front-end archive checksum and package manifest verified. Host migration and cold boot acceptance not asserted; historical preview images preserved."
       }
     ]
+  },
+  "aiHubPackage2140": {
+    "id": "ai-hub",
+    "version": "2.14.0",
+    "verifiedLocallyOn": "2026-12-27",
+    "scope": "Port coexistence build verified locally. Both ZIPs, file lists, CRC, SHA-256 and internal manifest digests checked. Existing screenshots and historical provenance preserved.",
+    "packages": [
+      {
+        "name": "AI-Hub-v2.14.0-Source.zip",
+        "bytes": 1621835,
+        "sha256": "d7e66f2e9b388103a6668eaad50f1ac06579767810c7341dd7ef3d5726b166f4",
+        "manifestSha256": "e688a764a4fe5574b5baf77f05fc8fe76411e1161e182609207e13ff30e26066"
+      },
+      {
+        "name": "AI-Hub-v2.14.0-Windows-x64.zip",
+        "bytes": 2042847,
+        "sha256": "81a795e518f6139f685b432213a5315f2c1b3046061d9b6da43cbec49f131d52",
+        "manifestSha256": "c44bb1c5c05c5e4f935a65ffe2536ebc4b3bc011d52746390b1df4c8a796c48c"
+      }
+    ],
+    "releaseUrl": "https://github.com/NOXEVYR/ai-hub/releases/tag/v2.14.0",
+    "sourceCommit": "9940e58b93adb7c62d64cea6e6578e7a44bd8e6c"
   }
 }
