@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "projects": [
     {
       "id": "yingxu",
@@ -720,60 +720,70 @@
       ],
       "category": "tools",
       "label": "AI 协作",
-      "version": "0.4.15",
+      "version": "0.13.0",
       "status": "候选版",
       "symbol": "ZQ",
-      "color": "mint",
-      "icon": "assets/icons/zhiqun.png",
-      "description": "在本地组织多个 AI 成员，让讨论、任务分工与人工验收留在同一个工作区。",
-      "details": "智群是一款本地运行的多 AI 协作工作区。为成员保留独立身份与会话，通过定向请求和通知安排协作，集中查看讨论与任务状态，并由人审查、验收结果。网页 AI 连接器用于连接外部 AI 网页会话。",
+      "color": "violet",
+      "icon": "assets/icons/zhiqun-5a40c3a7643e.png",
+      "description": "把任务发到群里，管理员安排起草、独立评审和汇总。每一步都有原稿和回执可看。",
+      "details": "需要把一份文案交给另一位 AI 找错时，打开管理员，选择可用成员，勾选「必须独立强评」。Codex 规划分工，第一位成员交稿，另一条后台通道用强模型复核，最后由 Codex 汇总到原对话。你可以对照初稿、评审意见和修改结果再做决定。",
       "features": [
-        "独立成员身份与会话隔离",
-        "定向请求、通知与任务状态",
-        "人工审查验收与网页 AI 连接器"
+        "一条消息安排起草和独立强评",
+        "确认文字摘录后交接材料",
+        "核对型号、思考档和交付回执",
+        "限额暂停，断线后按原单核对"
       ],
       "platform": "Windows",
-      "requirements": "Windows x64。本地客户端与配套浏览器扩展协同工作；完整包包含客户端、0.4.4 浏览器扩展与中文上手指南。连接网页 AI 时需相应账户与可用网页会话。",
+      "requirements": "Windows x64 和 Microsoft Edge WebView2 Runtime。管理员需要已登录的 Codex 命令行，独立强评还需另一条合格的后台通道，如已登录的 Antigravity。成员使用各自的网络服务和账号额度。",
       "downloads": [
         {
-          "label": "Windows x64 · 0.4.15 候选版完整包",
-          "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.4.15-preview/Zhiqun-0.4.15-Windows-x64.zip",
+          "label": "Windows x64 · 0.13.0 候选版 ZIP",
+          "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.13.0-preview/Zhiqun-0.13.0-Windows-x64.zip",
           "channel": "preview"
         }
       ],
-      "downloadNote": "0.4.15 公开候选版 · 可下载测试。网页连接兼容性仍在验证，不代表所有 AI 平台均已稳定可用。",
+      "downloadNote": "便携包约 18.8 MiB，未做代码签名。完整解压后先阅读「先读我.md」，再运行 AgentRoom.exe。老用户请先确认任务结束，备份数据和设置，再从托盘退出旧版。",
       "introductionUrl": "projects/zhiqun.html",
-      "date": "2026-11-15",
-      "update": "开放 Windows x64 候选版完整包下载，包含客户端、0.4.4 浏览器扩展和上手指南。网页 AI 兼容性仍在验证。",
+      "date": "2026-12-28",
+      "update": "新增「必须独立强评」。成员遇到限额时暂停派单，交接中断时先查原单，保留已收到的稿件。",
       "introduction": {
-        "eyebrow": "多 AI 协作 · 本地工作区",
-        "capabilitiesTitle": "把协作过程留在一个工作区",
-        "previewNote": "暂未提供经过核验的公开界面截图。",
+        "eyebrow": "多 AI 协作 · 本机工作区",
+        "capabilitiesTitle": "从一份初稿到可核对的成稿",
+        "previewNote": "智群 0.13.0 的空白对话。右侧可以选择成员，开启独立强评，并确认本轮的调用上限。",
         "sections": [
           {
-            "title": "各自独立，一起讨论",
-            "body": "区分成员身份与会话，让多个 AI 围绕同一件事交流，同时保留各自的上下文。"
+            "title": "说清谁来做什么",
+            "body": "选择 Codex 和 Antigravity，把目标发一次。管理员最多安排两位成员，含规划与汇总共预留四次调用。缺少合格的独立评审时会停止。"
           },
           {
-            "title": "把讨论变成明确任务",
-            "body": "通过定向请求和通知组织分工，在工作区查看讨论及任务状态，减少跨会话来回搬运。"
+            "title": "只交接选中的内容",
+            "body": "可以从对话或文本文件提取需要的片段。发送前查看内容和成员范围，删去不应分享的信息。管理员不会接管已有桌面会话或操作项目文件。"
           },
           {
-            "title": "结果由人验收",
-            "body": "保留人工审查与验收环节。网页 AI 连接器负责接入外部会话，不把收到回答等同于任务已完成。"
+            "title": "回到原单看结果",
+            "body": "对照分工、原答、耗时和模型回报。没有证据的型号或档位保留为未验证。连接中断时先核实原单，符合条件再确认补办，不会自动重发。"
           }
         ],
         "notes": [
-          "当前开放候选版程序包下载，源码仍为私有；公开下载仓库仅用于发行程序及使用说明。",
-          "下载后解压到独立文件夹，按包内指南启动客户端并加载配套扩展。首次测试请使用独立工作区，保留原有数据备份。",
-          "0.4.15 改进多段 Markdown 回答回读、异常领取后的恢复指引及打包保护。",
-          "已通过 198 项 Python 与 25 项 Node 回归，以及独立客户端启动、托盘、草稿保留和重启检查；真实 AI 网页收发仍待验收，不代表全平台稳定可用。"
+          "智群收进托盘后可以继续等待，退出后本机服务停止。后台协作不要求打开所有客户端，也不需要预先接入 Dot。",
+          "Gemini Windows 仍需手动提交。要静默收回，需已配置本机文件中转、匹配编号的回信文件，并保持智群运行。",
+          "本包不附带账号、额度或个人中转配置。可选网页扩展沿用 0.4.4，当前没有重新验证网页收发。请勿向成员提交密钥或未经授权的材料。"
         ]
       },
       "closedSource": true,
       "releaseSync": "manual",
       "documentationUrl": "https://github.com/NOXEVYR/zhiqun-releases#readme",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.4.15-preview"
+      "releaseNotesUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.13.0-preview",
+      "screenshots": [
+        {
+          "src": "assets/previews/zhiqun-ab6be225d743.png",
+          "label": "管理员与独立强评",
+          "caption": "智群 0.13.0 · 空白聊天室，已勾选独立强评 · 隔离环境界面截图",
+          "version": "0.13.0",
+          "width": 1440,
+          "height": 900
+        }
+      ]
     },
     {
       "id": "qingyu",

@@ -1846,5 +1846,36 @@
     ],
     "releaseUrl": "https://github.com/NOXEVYR/ai-hub/releases/tag/v2.14.0",
     "sourceCommit": "9940e58b93adb7c62d64cea6e6578e7a44bd8e6c"
+  },
+  "zhiqunPreview0130": {
+    "checkedAt": "2026-12-28",
+    "projectId": "zhiqun",
+    "version": "0.13.0",
+    "status": "public-preview",
+    "releaseUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.13.0-preview",
+    "publishedAt": "2026-12-27T18:24:44Z",
+    "package": {
+      "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.13.0-preview/Zhiqun-0.13.0-Windows-x64.zip",
+      "bytes": 19707891,
+      "sha256": "72c59d9b2a15bb3e77336e1c0ad93c08c4963ce3bd07116d15ce37fde3b04ed6",
+      "contents": "Windows x64 portable application, unchanged public browser connector 0.4.4, Chinese guides, notices and checksums"
+    },
+    "icon": {
+      "path": "assets/icons/zhiqun-5a40c3a7643e.png",
+      "source": "Zhiqun 0.13.0 application brand asset",
+      "sha256": "5a40c3a7643e361e91e4672af2725655ce46c48a392329fa7bc36c95a92aced2",
+      "kind": "application-brand-icon"
+    },
+    "preview": {
+      "path": "assets/previews/zhiqun-ab6be225d743.png",
+      "source": "Zhiqun 0.13.0 owner chat rendered in an isolated headless Edge profile. Empty room, manager enabled, no message submitted.",
+      "sha256": "ab6be225d74388950ad0f88ae03e80176affae1ebb002eb9561b164bd720ba32",
+      "width": 1440,
+      "height": 900,
+      "kind": "offscreen-ui-capture",
+      "version": "0.13.0"
+    },
+    "verification": "Anonymous public ZIP retrieved and checked against GitHub asset SHA-256, all 34 entries and CRC. Hidden start and restart of extracted application with disposable local profiles. No new model calls or real third-party webpage tests.",
+    "scope": "Public binary distribution only. Source remains private. The catalog download is pinned and manually reviewed."
   }
 }
