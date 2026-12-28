@@ -720,66 +720,74 @@
       ],
       "category": "tools",
       "label": "AI 协作",
-      "version": "0.13.0",
+      "version": "0.14.0",
       "status": "候选版",
       "symbol": "ZQ",
       "color": "violet",
       "icon": "assets/icons/zhiqun-5a40c3a7643e.png",
-      "description": "把任务发到群里，管理员安排起草、独立评审和汇总。每一步都有原稿和回执可看。",
-      "details": "需要把一份文案交给另一位 AI 找错时，打开管理员，选择可用成员，勾选「必须独立强评」。Codex 规划分工，第一位成员交稿，另一条后台通道用强模型复核，最后由 Codex 汇总到原对话。你可以对照初稿、评审意见和修改结果再做决定。",
+      "description": "在一个聊天室里安排多位 AI 写稿、复核和汇总。打开成员档案，先看谁能做什么，再决定交给谁。",
+      "details": "写一份需要交叉核对的稿子时，先看「成员档案」里的分工、可用模型和思考档。选好成员，把目标发给管理员。Codex 负责规划与汇总，你可以在同一对话里对照初稿、评审意见和最终交付。",
       "features": [
-        "一条消息安排起草和独立强评",
-        "确认文字摘录后交接材料",
-        "核对型号、思考档和交付回执",
-        "限额暂停，断线后按原单核对"
+        "查看成员能力、模型来源与限制",
+        "用配置添加专员，空闲时重新加载",
+        "两条独立通道分别起草与强评",
+        "对照原稿、思考档与回执"
       ],
       "platform": "Windows",
-      "requirements": "Windows x64 和 Microsoft Edge WebView2 Runtime。管理员需要已登录的 Codex 命令行，独立强评还需另一条合格的后台通道，如已登录的 Antigravity。成员使用各自的网络服务和账号额度。",
+      "requirements": "Windows x64 和 Microsoft Edge WebView2 Runtime。管理员需要已登录的 Codex 命令行。独立强评还需另一条合格的后台通道，例如已登录的 Antigravity。各成员使用自己的网络服务和账号额度。",
       "downloads": [
         {
-          "label": "Windows x64 · 0.13.0 候选版 ZIP",
-          "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.13.0-preview/Zhiqun-0.13.0-Windows-x64.zip",
+          "label": "Windows x64 · 0.14.0 候选版 ZIP",
+          "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.14.0-preview/Zhiqun-0.14.0-Windows-x64.zip",
           "channel": "preview"
         }
       ],
-      "downloadNote": "便携包约 18.8 MiB，未做代码签名。完整解压后先阅读「先读我.md」，再运行 AgentRoom.exe。老用户请先确认任务结束，备份数据和设置，再从托盘退出旧版。",
+      "downloadNote": "便携包约 18.8 MiB，未做代码签名。完整解压后先读「先读我.md」，再运行 AgentRoom.exe。更新前请先等任务完成，备份数据和设置，从托盘退出旧版。",
       "introductionUrl": "projects/zhiqun.html",
       "date": "2026-12-28",
-      "update": "新增「必须独立强评」。成员遇到限额时暂停派单，交接中断时先查原单，保留已收到的稿件。",
+      "update": "新增成员档案和按岗位选模。可用配置复用现有通道，也可通过独立运行的文字插件接入新成员。",
       "introduction": {
         "eyebrow": "多 AI 协作 · 本机工作区",
-        "capabilitiesTitle": "从一份初稿到可核对的成稿",
-        "previewNote": "智群 0.13.0 的空白对话。右侧可以选择成员，开启独立强评，并确认本轮的调用上限。",
+        "capabilitiesTitle": "从选人到验收",
+        "previewNote": "智群 0.14.0 在空白对话中展示成员档案和管理员设置。截图中的型号来自当时的本机目录，登录状态和剩余额度需另行确认。",
         "sections": [
           {
-            "title": "说清谁来做什么",
-            "body": "选择 Codex 和 Antigravity，把目标发一次。管理员最多安排两位成员，含规划与汇总共预留四次调用。缺少合格的独立评审时会停止。"
+            "title": "先看能力，再安排分工",
+            "body": "打开侧栏的「成员档案」，对照起草、分析、改写和评审各自的模型与档位。需要另一位 AI 找错时，选择 Codex 和 Antigravity，勾选「必须独立强评」。含规划和汇总最多四次调用。"
           },
           {
-            "title": "只交接选中的内容",
-            "body": "可以从对话或文本文件提取需要的片段。发送前查看内容和成员范围，删去不应分享的信息。管理员不会接管已有桌面会话或操作项目文件。"
+            "title": "添加一位中文编辑",
+            "body": "在包内 docs/manager-examples 中找到 editor_zh.json。核对后复制到本实例的 data/manager-members 目录。等管理员空闲，点「重新加载配置」并勾选新成员。同一通道的专员共享额度，不能互相独立强评。"
           },
           {
-            "title": "回到原单看结果",
-            "body": "对照分工、原答、耗时和模型回报。没有证据的型号或档位保留为未验证。连接中断时先核实原单，符合条件再确认补办，不会自动重发。"
+            "title": "逐步核对交付",
+            "body": "先预览要交接的材料摘录。交稿后查看每一步的用时、原文和回执。请求型号、插件自报和服务端证据分开显示。结果未知时先查原单，不会自动重发。"
           }
         ],
         "notes": [
-          "智群收进托盘后可以继续等待，退出后本机服务停止。后台协作不要求打开所有客户端，也不需要预先接入 Dot。",
-          "Gemini Windows 仍需手动提交。要静默收回，需已配置本机文件中转、匹配编号的回信文件，并保持智群运行。",
-          "本包不附带账号、额度或个人中转配置。可选网页扩展沿用 0.4.4，当前没有重新验证网页收发。请勿向成员提交密钥或未经授权的材料。"
+          "接入其他服务需单独核准并运行本机文字插件。文件交接使用明文，请核对目录权限、隐私和费用。插件不能通过配置取得强评、材料或执行命令的权限。",
+          "智群收进托盘可继续等待。后台协作不要求打开所有客户端。Gemini Windows 仍需人工提交，静默收件需要另行配置本机文件中转。",
+          "公开包不附带账号、额度或第三方插件。可选网页扩展沿用 0.4.4，本轮未重测真实网页收发。请勿分享密钥或未经授权的材料。"
         ]
       },
       "closedSource": true,
       "releaseSync": "manual",
       "documentationUrl": "https://github.com/NOXEVYR/zhiqun-releases#readme",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.13.0-preview",
+      "releaseNotesUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.14.0-preview",
       "screenshots": [
         {
-          "src": "assets/previews/zhiqun-ab6be225d743.png",
-          "label": "管理员与独立强评",
-          "caption": "智群 0.13.0 · 空白聊天室，已勾选独立强评 · 隔离环境界面截图",
-          "version": "0.13.0",
+          "src": "assets/previews/zhiqun-61e8da5d40fb.png",
+          "label": "成员档案与选模",
+          "caption": "智群 0.14.0 · Codex 的可用岗位与选模档位 · 隔离环境界面截图",
+          "version": "0.14.0",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "assets/previews/zhiqun-d9a234e6c307.png",
+          "label": "管理员和独立强评",
+          "caption": "智群 0.14.0 · 管理员开启独立强评 · 空白对话截图",
+          "version": "0.14.0",
           "width": 1440,
           "height": 900
         }

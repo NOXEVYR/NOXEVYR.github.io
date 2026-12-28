@@ -1877,5 +1877,45 @@
     },
     "verification": "Anonymous public ZIP retrieved and checked against GitHub asset SHA-256, all 34 entries and CRC. Hidden start and restart of extracted application with disposable local profiles. No new model calls or real third-party webpage tests.",
     "scope": "Public binary distribution only. Source remains private. The catalog download is pinned and manually reviewed."
+  },
+  "zhiqunPreview0140": {
+    "checkedAt": "2026-12-28",
+    "projectId": "zhiqun",
+    "version": "0.14.0",
+    "status": "public-preview",
+    "releaseUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.14.0-preview",
+    "publishedAt": "2026-12-28T06:32:55Z",
+    "package": {
+      "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.14.0-preview/Zhiqun-0.14.0-Windows-x64.zip",
+      "bytes": 19746586,
+      "sha256": "14662e5893b56a523033af8129622eb20afe308a191ca072ba5e40b0c2eb89bf",
+      "contents": "Windows x64 portable application, unchanged public browser connector 0.4.4, inactive member templates, Chinese guides, notices and checksums"
+    },
+    "icon": {
+      "path": "assets/icons/zhiqun-5a40c3a7643e.png",
+      "source": "Zhiqun 0.14.0 application brand asset",
+      "sha256": "5a40c3a7643e361e91e4672af2725655ce46c48a392329fa7bc36c95a92aced2",
+      "kind": "application-brand-icon"
+    },
+    "preview": {
+      "path": "assets/previews/zhiqun-61e8da5d40fb.png",
+      "source": "Zhiqun 0.14.0 owner chat rendered in an isolated headless Edge profile. Empty room, member profiles open. No messages, account data, or demo tasks.",
+      "sha256": "61e8da5d40fb8115f48a0998a67cc5ebec8c85979bf23ebdddf9d25c2bc44b82",
+      "width": 1440,
+      "height": 900,
+      "kind": "offscreen-ui-capture",
+      "version": "0.14.0"
+    },
+    "managerPreview": {
+      "path": "assets/previews/zhiqun-d9a234e6c307.png",
+      "source": "Zhiqun 0.14.0 isolated empty room in headless Edge. Manager and independent review enabled, no task sent.",
+      "sha256": "d9a234e6c307529f70293eaa2b459bf6c21b01d524be1a7b20594fd0419fba8c",
+      "width": 1440,
+      "height": 900,
+      "kind": "offscreen-ui-capture",
+      "version": "0.14.0"
+    },
+    "verification": "Anonymous public ZIP retrieved and checked against GitHub asset SHA-256, all 38 entries and CRC. Hidden start and restart of extracted application with disposable local profiles. No new model calls or real third-party webpage tests.",
+    "scope": "Public binary distribution only. Source remains private. The catalog download is pinned and manually reviewed."
   }
 }
