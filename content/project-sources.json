@@ -1917,5 +1917,45 @@
     },
     "verification": "Anonymous public ZIP retrieved and checked against GitHub asset SHA-256, all 38 entries and CRC. Hidden start and restart of extracted application with disposable local profiles. No new model calls or real third-party webpage tests.",
     "scope": "Public binary distribution only. Source remains private. The catalog download is pinned and manually reviewed."
+  },
+  "zhiqunPreview0150": {
+    "checkedAt": "2026-12-30",
+    "projectId": "zhiqun",
+    "version": "0.15.0",
+    "status": "public-preview",
+    "releaseUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.15.0-preview",
+    "publishedAt": "2026-12-29T16:14:33Z",
+    "package": {
+      "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.15.0-preview/Zhiqun-0.15.0-Windows-x64.zip",
+      "bytes": 29756476,
+      "sha256": "0b29ade54bae64dc677632c2f0e084c291abb1ca7d26eed6c1cdfb121b8e71e1",
+      "contents": "Windows x64 desktop and standalone stdio executables, public browser connector 0.4.4, inactive examples, Chinese guides, checksums and licenses"
+    },
+    "icon": {
+      "path": "assets/icons/zhiqun-5a40c3a7643e.png",
+      "source": "Zhiqun 0.15.0 application brand asset",
+      "sha256": "5a40c3a7643e361e91e4672af2725655ce46c48a392329fa7bc36c95a92aced2",
+      "kind": "application-brand-icon"
+    },
+    "preview": {
+      "path": "assets/previews/zhiqun-8fbc60ea9578.png",
+      "source": "Zhiqun 0.15.0 empty owner conversation rendered in an isolated offscreen Edge profile with the member pane collapsed. No chat or real model call.",
+      "sha256": "8fbc60ea9578906ac9511ec8e7b0f38422333b3ed6a56d9c686dfc742fabab84",
+      "width": 1440,
+      "height": 900,
+      "kind": "offscreen-ui-capture",
+      "version": "0.15.0"
+    },
+    "musePreview": {
+      "path": "assets/previews/zhiqun-dccb1bdbd2a3.png",
+      "source": "Zhiqun 0.15.0 local AI settings in an isolated offscreen Edge profile, before folder binding. No real user data, task IDs or approvals.",
+      "sha256": "dccb1bdbd2a3f193d7bdc1b738b0b2df849ef12211f988198eb55f6eac985c3d",
+      "width": 1440,
+      "height": 900,
+      "kind": "offscreen-ui-capture",
+      "version": "0.15.0"
+    },
+    "verification": "Anonymous release download matched the asset digest and all 40 ZIP members. Hidden desktop startup and reopen, stdio tool list, synthetic out-of-order replies and interruption recovery passed. No new live AI calls.",
+    "scope": "Public candidate binaries only. Closed source. Manual catalog pin."
   }
 }
