@@ -6,8 +6,10 @@ import {fileURLToPath} from 'node:url';
 import {validCatalog, projectCard, projectImages, updateList, escapeHtml, projectTarget, isPending} from '../public/catalog-render.js';
 import {initializeCatalog} from '../public/app.js';
 import {projectIntroduction} from './project-introduction.mjs';
+import {listedProjects} from './sync-policy.mjs';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const data = JSON.parse(await readFile(resolve(root, 'content/projects.json'), 'utf8'));
+data.projects = listedProjects(data.projects);
 let checks = 0;
 function check(name, fn) { fn(); checks++; console.log(`PASS ${name}`); }
 class Node {

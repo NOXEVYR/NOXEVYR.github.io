@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {resolve, dirname, sep} from 'node:path';
 import {projectCard, updateList, validCatalog} from '../public/catalog-render.js';
 import {projectIntroduction} from './project-introduction.mjs';
+import {listedProjects} from './sync-policy.mjs';
 const production = process.argv.includes('--production');
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = resolve(projectRoot, 'public');
@@ -11,6 +12,7 @@ const output = resolve(projectRoot, production ? 'dist-production' : 'dist');
 // Only these two generated directories may be replaced by the build.
 if (dirname(output) !== projectRoot || !['dist', 'dist-production'].includes(output.slice(projectRoot.length + 1))) throw Error('Unsafe output directory');
 const data = JSON.parse(await readFile(resolve(projectRoot, 'content/projects.json'), 'utf8'));
+data.projects = listedProjects(data.projects);
 if (!validCatalog(data)) throw Error('Incomplete or invalid project catalog');
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[character]));
 const ids = new Set();

@@ -11,7 +11,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const data = JSON.parse(await readFile(resolve(root, 'content/projects.json'), 'utf8'));
 const published = data.projects.find(p => p.id === 'casecontrol');
 const pending = {...structuredClone(published), pending: true, status: '待发布', downloads: [], downloadNote: '开发中，尚未发布下载。'};
-for (const key of ['sourceUrl','documentationUrl','releaseNotesUrl']) delete pending[key];
+for (const key of ['sourceUrl','documentationUrl','releaseNotesUrl','listed']) delete pending[key];
 const pendingData = {...data, projects: data.projects.map(p => p.id === pending.id ? pending : p)};
 let checks = 0;
 function check(name, test) { test(); checks++; console.log(`PASS ${name}`); }
@@ -59,8 +59,10 @@ check('Zhiqun public preview keeps private source separate', () => {
 const fetched = [];
 const before = structuredClone(pending);
 await syncPublishedProjects(pendingData.projects, async p => { fetched.push(p.id); });
-check('release sync does not invoke network work for pending projects', () => {
-  assert.ok(!fetched.includes(pending.id)); assert.ok(!fetched.includes('zhiqun')); assert.equal(fetched.length, pendingData.projects.filter(p => !p.pending && p.releaseSync !== 'manual').length); assert.deepEqual(pending, before);
+check('release sync skips pending, manual and unlisted projects', () => {
+  const expected = pendingData.projects.filter(p => !p.pending && p.releaseSync !== 'manual' && p.listed !== false);
+  assert.deepEqual(fetched, expected.map(p => p.id));
+  assert.deepEqual(pending, before);
 });
 check('card, fallback, links and updates never invent repository URLs', () => {
   assert.equal(sourceLink(pending), ''); assert.equal(projectTarget(pending), pending.introductionUrl); assert.equal(updateLink(pending), pending.introductionUrl);
@@ -98,14 +100,32 @@ check('actual dialog presents pending status and one real introduction link', ()
 });
 if (process.argv.includes('--built')) {
   for (const directory of ['dist','dist-production']) {
-    const output=resolve(root,directory); const page=resolve(output,published.introductionUrl); const html=await readFile(page,'utf8');
-    check(`${directory}: standalone introduction generated from catalog`,()=>assert.equal(html,projectIntroduction(published)));
-    for (const match of html.matchAll(/(?:src|href)="([^"#]+)(?:#[^"]*)?"/g)) {
-      if (/^https:/.test(match[1])) continue;
-      const path=resolve(dirname(page),match[1]); assert.ok(path.startsWith(output)); assert.ok((await stat(path)).size>0,match[1]);
+    const output = resolve(root, directory);
+    const index = await readFile(resolve(output, 'index.html'), 'utf8');
+    const payload = await readFile(resolve(output, 'data.js'), 'utf8');
+    const catalog = JSON.parse(payload.replace(/^window\.PORTFOLIO = /, '').replace(/;\s*$/, ''));
+    check(`${directory}: public data contains only listed projects`, () => {
+      assert.deepEqual(catalog.projects, data.projects.filter(p => p.listed !== false));
+    });
+    for (const p of data.projects) {
+      if (p.listed === false) {
+        assert.ok(!index.includes(`data-project="${p.id}"`));
+        assert.ok(!index.includes(p.name));
+        if (p.introductionUrl) await assert.rejects(stat(resolve(output, p.introductionUrl)), {code: 'ENOENT'});
+        continue;
+      }
+      if (!p.introductionUrl) continue;
+      const page = resolve(output, p.introductionUrl);
+      const html = await readFile(page, 'utf8');
+      check(`${directory}: ${p.id} standalone introduction generated from catalog`, () => {
+        assert.equal(html, projectIntroduction(p));
+        assert.ok(index.includes(`href="${p.introductionUrl}"`));
+      });
+      for (const match of html.matchAll(/(?:src|href)="([^"#]+)(?:#[^"]*)?"/g)) {
+        if (/^https:/.test(match[1])) continue;
+        const path=resolve(dirname(page),match[1]); assert.ok(path.startsWith(output)); assert.ok((await stat(path)).size>0,match[1]);
+      }
     }
-    
-    const index=await readFile(resolve(output,'index.html'),'utf8'); assert.ok(index.includes(`href="${pending.introductionUrl}"`));
   }
 }
 console.log(`Pending project CPU checks: ${checks} passed.`);

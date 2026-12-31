@@ -282,6 +282,7 @@
     },
     {
       "id": "codex-switcher",
+      "listed": false,
       "name": "Codex Switcher",
       "english": "API 配置切换",
       "category": "tools",
@@ -444,6 +445,7 @@
     },
     {
       "id": "env-anchor",
+      "listed": false,
       "name": "环境锚点",
       "english": "EnvAnchor",
       "category": "tools",
@@ -616,6 +618,7 @@
     },
     {
       "id": "casecontrol",
+      "listed": false,
       "name": "机箱控制台",
       "english": "CaseControl",
       "category": "tools",
