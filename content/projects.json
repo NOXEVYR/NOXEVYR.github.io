@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "projects": [
     {
       "id": "yingxu",
@@ -720,74 +720,74 @@
       ],
       "category": "tools",
       "label": "AI 协作",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "status": "候选版",
       "symbol": "ZQ",
       "color": "violet",
       "icon": "assets/icons/zhiqun-5a40c3a7643e.png",
-      "description": "在同一个聊天室里分工、审稿和汇总。个人 Muse 可一次领取多道文字题，智群自动把每份回答放回对应对话。",
-      "details": "有两篇稿子要分别审阅？在 Codex 里列好任务，让智群生成一份清单。把领取消息发给个人 Muse 一次，两份意见就会分别回到原对话，无需手动复制答案。",
+      "description": "在群里说一次目标，让管理员安排起草、独立强评和汇总。原答、收件状态和型号依据都能逐步核对。",
+      "details": "让 Codex 写初稿，交给 Antigravity 独立找错，再由管理员汇总。遇到只回了一半的稿子，智群会标出收件异常，暂停依赖它的后续步骤。",
       "features": [
-        "管理员按成员能力分工",
-        "个人 Muse 一次领取整批文字题",
-        "逐题收回原答和回执",
-        "按原批号恢复收件，避免重复派单"
+        "管理员分工与独立强评",
+        "按任务核验 Antigravity 额度",
+        "标出不完整回复和型号依据",
+        "个人 Muse 整批领取、逐题收回"
       ],
       "platform": "Windows",
-      "requirements": "Windows x64 和 Microsoft Edge WebView2 Runtime。管理员需要已登录的 Codex 命令行。个人 Muse 需要能读写本机文件的客户端和已授权的专用目录。各成员使用自己的账号和额度。",
+      "requirements": "Windows x64 和 Microsoft Edge WebView2 Runtime。管理员需已登录的 Codex 命令行，独立强评需另一条合格通道。各成员使用自己的账号、网络和额度。",
       "downloads": [
         {
-          "label": "Windows x64 · 0.15.0 候选版 ZIP",
-          "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.15.0-preview/Zhiqun-0.15.0-Windows-x64.zip",
+          "label": "Windows x64 · 0.16.0 候选版 ZIP",
+          "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.16.0-preview/Zhiqun-0.16.0-Windows-x64.zip",
           "channel": "preview"
         }
       ],
-      "downloadNote": "便携包约 28.4 MiB，未做代码签名。先备份旧版数据和设置，退出托盘后完整解压。用 AgentRoom.exe 打开智群，保留同目录的本机接口 ZhiqunAI.exe。",
+      "downloadNote": "便携包约 28.4 MiB，未做代码签名。请先备份记录和设置，退出旧版后完整解压。双击 AgentRoom.exe 启动，保留同目录的本机接口 ZhiqunAI.exe。",
       "introductionUrl": "projects/zhiqun.html",
-      "date": "2026-12-30",
-      "update": "新增个人 Muse 整批领取。在 Muse 里手动发一次领取消息，智群逐题收回，收齐即结束，无需定时检查。",
+      "date": "2026-12-31",
+      "update": "新增按任务核验 Antigravity 到期暂停、检查回复完整性和分列型号证据。结果不明时保留原单，不自动重发。",
       "introduction": {
         "eyebrow": "多 AI 协作 · 本机工作区",
-        "capabilitiesTitle": "从分工到收件",
-        "previewNote": "智群 0.15.0 的空白对话和个人 Muse 设置。截图来自隔离环境，未绑定个人目录，也没有发送任务。",
+        "capabilitiesTitle": "从一句话到验收",
+        "previewNote": "智群 0.16.0 的聊天首页和管理员配置。两张截图均来自空白环境，展示提交前的选择，未发送任务。",
         "sections": [
           {
-            "title": "让管理员安排分工",
-            "body": "在「成员档案」查看岗位、模型和思考档。想让一位起草、另一位找错，可选择 Codex 和 Antigravity，勾选「必须独立强评」。独立评审需要两条合格通道。"
+            "title": "安排两位成员交叉审稿",
+            "body": "先在「成员档案」查看各自的能力。打开「管理员」，勾选「必须独立强评」，写清目标与验收要求。两条合格通道分别交稿和评审，连同规划、汇总最多调用四次。"
           },
           {
-            "title": "一条消息领取整批",
-            "body": "把本机接口接到 Codex，登记已授权的专用目录。确认题目和数量后，等智群显示「等待领取」，将带批号的完整消息发给个人 Muse 一次。智群不会自行唤醒 Muse。"
+            "title": "轮到成员时再查额度",
+            "body": "如果 Antigravity 的定时暂停已经到期，智群在派单前核对对应型号的额度组。短期和每周余量都能确认才放行这一步。核验不明时保留暂停，不在后台反复查询。"
           },
           {
-            "title": "按原单接着收",
-            "body": "保留本批收件进程，或让智群驻留托盘。先交的答复先入库，每题各有一张回执。若中途退出，按原批号核对并恢复收件，无需换号重发。"
+            "title": "回到原答核对结论",
+            "body": "智群检查每步的结束标记，疑似截断的片段不会传给下游。回执分列请求型号、客户端记录和服务端回报，缺少依据时标明未验证。文字验收仍需结合事实判断。"
           }
         ],
         "notes": [
-          "专用目录默认不派单。同一批的文字会放在一份明文清单里，需保密的内容请分批处理。切勿提交密钥、私人资料或未获授权的文件。",
-          "个人 Muse 由你在客户端发起领取，无需邮件或定时检查。文件回执无法核实服务端型号和实际用量。Gemini Windows 仍需手动提交，静默收件需另行配置。",
-          "包内「先读我.md」和 docs/personal-muse.md 提供接入步骤。可通过配置添加专员。第三方插件需自行核准，账号、模型及用量不会随程序提供。"
+          "使用个人 Muse 时，在已授权的专用目录里准备一批文字题，手动发一次领取消息，智群逐题收回。智群不会自行唤醒 Muse。Gemini Windows 仍需手动提交，静默收件需另行配置。",
+          "本机协作入口只在本机开放。交给成员的文字会由相应模型服务处理，请勿提交密钥、客户隐私或未经授权的材料。程序不附带账号或模型额度。",
+          "请先读包内「先读我.md」和 docs/acceptance-0160.md。额度核验只适用于能识别的 Antigravity 命令行及型号组，其他成员仍按各自的暂停规则处理。"
         ]
       },
       "closedSource": true,
       "releaseSync": "manual",
       "documentationUrl": "https://github.com/NOXEVYR/zhiqun-releases#readme",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.15.0-preview",
+      "releaseNotesUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.16.0-preview",
       "screenshots": [
         {
-          "src": "assets/previews/zhiqun-8fbc60ea9578.png",
+          "src": "assets/previews/zhiqun-54857307b5fb.png",
           "label": "智群聊天首页",
-          "caption": "智群 0.15.0 · 空白对话与任务入口 · 成员栏已收起",
-          "version": "0.15.0",
+          "caption": "智群 0.16.0 · 空白对话与任务入口",
+          "version": "0.16.0",
           "width": 1440,
           "height": 900
         },
         {
-          "src": "assets/previews/zhiqun-dccb1bdbd2a3.png",
-          "label": "个人 Muse 整批领取",
-          "caption": "智群 0.15.0 · 本机 AI 接口中的个人 Muse 设置 · 尚未绑定目录",
-          "version": "0.15.0",
+          "src": "assets/previews/zhiqun-1d32cb6624f4.png",
+          "label": "管理员与独立强评",
+          "caption": "智群 0.16.0 · 选择 Codex 和 Antigravity，开启「必须独立强评」",
+          "version": "0.16.0",
           "width": 1440,
           "height": 900
         }

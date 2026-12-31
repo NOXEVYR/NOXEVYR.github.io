@@ -1957,5 +1957,45 @@
     },
     "verification": "Anonymous release download matched the asset digest and all 40 ZIP members. Hidden desktop startup and reopen, stdio tool list, synthetic out-of-order replies and interruption recovery passed. No new live AI calls.",
     "scope": "Public candidate binaries only. Closed source. Manual catalog pin."
+  },
+  "zhiqunPreview0160": {
+    "checkedAt": "2026-12-31",
+    "projectId": "zhiqun",
+    "version": "0.16.0",
+    "status": "public-preview",
+    "releaseUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.16.0-preview",
+    "publishedAt": "2026-12-31T07:53:42Z",
+    "package": {
+      "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.16.0-preview/Zhiqun-0.16.0-Windows-x64.zip",
+      "bytes": 29807961,
+      "sha256": "c5d550e65ec7be3124603150286e63f0211b60976b7b87efa199a3358eab5c0a",
+      "contents": "Windows x64 desktop and standalone stdio executables, public browser connector 0.4.4, inactive examples, Chinese guides, checksums and licenses"
+    },
+    "icon": {
+      "path": "assets/icons/zhiqun-5a40c3a7643e.png",
+      "source": "Zhiqun 0.16.0 application brand asset",
+      "sha256": "5a40c3a7643e361e91e4672af2725655ce46c48a392329fa7bc36c95a92aced2",
+      "kind": "application-brand-icon"
+    },
+    "preview": {
+      "path": "assets/previews/zhiqun-54857307b5fb.png",
+      "source": "Zhiqun 0.16.0 empty owner conversation rendered in an isolated offscreen Edge profile with the member pane collapsed. No chat or real model call.",
+      "sha256": "54857307b5fb235b9bd59f7566a9bb90b027fd55343aafb620b4ec339ddff14b",
+      "width": 1440,
+      "height": 900,
+      "kind": "offscreen-ui-capture",
+      "version": "0.16.0"
+    },
+    "managerPreview": {
+      "path": "assets/previews/zhiqun-1d32cb6624f4.png",
+      "source": "Zhiqun 0.16.0 manager with independent review selected in an isolated offscreen Edge profile before submission. No real user data, task IDs or approvals.",
+      "sha256": "1d32cb6624f4082798200a65b501bb57069bbd733b9b23dbbeb6f15eb1c9909a",
+      "width": 1440,
+      "height": 900,
+      "kind": "offscreen-ui-capture",
+      "version": "0.16.0"
+    },
+    "verification": "Anonymous release download matched the asset digest and all 41 ZIP members. Hidden desktop startup and reopen, stdio tool list, synthetic out-of-order replies and interruption recovery passed. No new live AI calls.",
+    "scope": "Public candidate binaries only. Closed source. Manual catalog pin."
   }
 }
