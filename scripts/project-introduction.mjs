@@ -3,7 +3,8 @@ import {escapeHtml as esc, imageDimensions, projectImages, hasStatus, external} 
 // Local introduction paths are validated by validCatalog before this is called.
 export function projectIntroduction(p) {
   const mainDownload = p.downloads[0];
-  const releaseLinks = [[p.documentationUrl, '使用说明'], [p.sourceUrl, '源码'], [p.releaseNotesUrl, '发布说明']].filter(([url]) => url);
+  const checksum = p.downloads.find(item => item.channel === 'checksum');
+  const releaseLinks = [[checksum?.url, 'SHA-256 校验文件'], [p.documentationUrl, '使用说明'], [p.sourceUrl, '源码'], [p.releaseNotesUrl, '发布说明']].filter(([url]) => url);
   const images = projectImages(p);
   const figure = (shot, index) => `<figure><a href="../${esc(shot.originalSrc || shot.src)}" ${external} aria-label="查看${esc(shot.label || '界面')}原图"><img src="../${esc(shot.src)}" alt="${esc(shot.caption)}" ${imageDimensions(shot.width, shot.height)} loading="${index ? 'lazy' : 'eager'}" decoding="async"></a><figcaption>${esc(shot.caption)} · <a href="../${esc(shot.originalSrc || shot.src)}" ${external}>查看原图 ↗</a></figcaption></figure>`;
   return `<!doctype html>

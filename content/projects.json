@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "projects": [
     {
       "id": "yingxu",
@@ -802,81 +802,116 @@
       "english": "Qingyu",
       "aliases": [
         "轻域桌面",
-        "桌面挂件"
+        "桌面挂件",
+        "轻域 4.0",
+        "星渊",
+        "窗口组",
+        "快捷搜索"
       ],
       "category": "tools",
       "label": "桌面工作区",
-      "version": "0.3.146",
-      "status": "预览版",
+      "version": "4.0.0",
+      "status": "已发布",
       "symbol": "QY",
       "color": "blue",
       "icon": "assets/icons/qingyu-27ce5cc6a93c.png",
-      "description": "在原来的 Windows 桌面放置挂件，用快捷键呼出菜单、查找本机文件，或切换一组工作窗口。",
-      "details": "轻域在托盘常驻。你可以把便签、天气和频谱放在桌面，也可以只在呼出菜单时显示。一项工作用到的资料、编辑器和预览窗口可以编为一组。",
+      "description": "在 Windows 桌面一键呼出常用工具，搜文件，把同一项工作的窗口一起收起或还原。",
+      "details": "按 Alt + Q，常用入口、时钟和专注计时在桌面展开。打开素材、切换窗口，或把常用文件放进九宫格。用完再按一次，回到原来的工作窗口。",
       "features": [
-        "按自定义热键展开多级菜单",
-        "按文件名搜索固定盘，打开或定位结果",
-        "独立挂件与窗口分组联动"
+        "双击主环圆心，切换原生玻璃与四种星空样式",
+        "Alt + W 搜索应用、文件和文件夹，回车打开，右键选择动作",
+        "Alt + G 管理窗口组，一起拖动、最小化或还原",
+        "右键修改常用入口，或预览自己的 AI 助手生成的定制草案"
       ],
       "platform": "Windows",
-      "requirements": "Windows 11 22H2 或更高版本，x64，.NET 8 桌面运行时。解压到可写目录后启动。",
+      "requirements": "Windows 10 2004 及以上 x64 或 Windows 11 x64。已包含 .NET 8 桌面运行时。玻璃和星空效果取决于系统、显卡与驱动。",
       "downloads": [
         {
-          "label": "Windows x64 · R146 预览版",
-          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v0.3.146-preview/Qingyu-R146-win-x64.zip",
-          "channel": "preview"
+          "label": "轻域 4.0 · Windows x64",
+          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.0/Qingyu-4.0.0-win-x64.zip",
+          "channel": "stable"
+        },
+        {
+          "label": "SHA-256 校验文件",
+          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.0/Qingyu-4.0.0-win-x64.zip.sha256",
+          "channel": "checksum"
         }
       ],
-      "downloadNote": "R146 公开预览版，ZIP 约 12.2 MiB。解压后运行「轻域 R146.exe」。",
+      "downloadNote": "4.0 正式版，ZIP 约 70.5 MiB。完整解压到新文件夹，双击「轻域星渊.exe」。程序未签名，下载后可核对 SHA-256。",
       "introductionUrl": "projects/qingyu.html",
-      "date": "2026-11-26",
-      "update": "发布 R146，加入可暂停的固定盘名称索引，改进菜单回焦、挂件布局和窗口组恢复。",
+      "date": "2027-01-01",
+      "update": "轻域 4.0 正式发布。用主环呼出常用工具，按名称或拼音搜文件，把打开的窗口编成组。",
       "introduction": {
-        "eyebrow": "Windows · 桌面工作区",
-        "capabilitiesTitle": "在常用窗口之间工作",
-        "previewNote": "截图来自 R146 实际界面，使用示例数据和原创背景。",
+        "eyebrow": "Windows · 个人桌面工作区",
+        "capabilitiesTitle": "从找到文件到切换工作",
+        "previewNote": "画面来自轻域 4.0 在隔离桌面中的自有界面图层，使用自绘背景和示例文件。角落的 CPU、内存显示整机状态。",
         "sections": [
           {
-            "title": "桌面上只留需要的挂件",
-            "body": "单独拖动、锁定或隐藏挂件，关闭编辑器后继续使用。布局可保存在预设中，也可切换到独立工作区。"
+            "title": "输入名字的一部分",
+            "body": "按 Alt + W，用简称、拼音或名称中间的字查找应用和文件。回车打开，Ctrl + 回车定位。右键可复制路径或选择本机支持的动作。"
           },
           {
-            "title": "从菜单进入，从搜索直达",
-            "body": "用快捷键逐层展开菜单。输入文件名时看到收录进度，Enter 打开，Ctrl+Enter 在资源管理器中定位。"
+            "title": "让窗口一起行动",
+            "body": "按 Ctrl + G 选中已打开的文件夹、编辑器和预览窗口，确认后就能一起移动、收起或还原。按 Alt + G 管理分组或解绑。"
           },
           {
-            "title": "一次切换整组窗口",
-            "body": "分组保存资料、编辑器和预览窗口。需要时整组前置、最小化或恢复，也可开启联动拖动。"
+            "title": "把常用操作放到手边",
+            "body": "右键九宫格指定文件、文件夹或程序。也可以把截图和需求交给自己的 AI 助手，按包内说明生成草案，在本机预览并确认。"
           }
         ],
         "notes": [
-          "公开仓库存放下载包、使用说明及第三方组件声明。",
-          "首次实际搜索时开始索引本机固定盘，可暂停或继续。"
+          "右键托盘图标可查看实际快捷键。遇到占用时轻域会尝试备用组合，也可在「更多设置」里修改。",
+          "文件名索引会逐步建立。受限目录、尚未完成索引或已拔出的磁盘可能没有结果。",
+          "升级前保存编辑，再退出旧程序。同系列设置和绑定会保留。请单独保留旧目录和数据备份，R146 预览版仍可从发布说明中找到。",
+          "已在单台 Windows 电脑完成解压和交互回归。跨电脑、多屏混合缩放和中文输入法组合还需进一步验证。"
         ]
       },
       "screenshots": [
         {
-          "src": "assets/previews/qingyu-menu-81301fdb36ee.png",
-          "label": "桌面三级呼出菜单",
-          "caption": "轻域 R146 · 实际 WPF 菜单，隔离示例数据与原创背景。",
-          "version": "0.3.146",
-          "width": 2560,
-          "height": 1440
+          "src": "assets/previews/qingyu-4-ring-9d3dd322a8e0.webp",
+          "label": "玻璃主环",
+          "caption": "按 Alt + Q 呼出主环，常用入口、时钟和专注计时同时出现。",
+          "version": "4.0.0",
+          "width": 1600,
+          "height": 900
         },
         {
-          "src": "assets/previews/qingyu-console-16fe8aad0643.png",
-          "label": "控制台 · 应用与搜索",
-          "caption": "轻域 R146 · 控制台内建搜索入口，使用隔离示例目录。",
-          "version": "0.3.146",
-          "width": 1100,
-          "height": 760
+          "src": "assets/previews/qingyu-4-search-703eba4d659c.webp",
+          "label": "快捷搜索",
+          "caption": "在示例目录中输入「月光」，选中文件夹后可按回车打开，或右键查看动作。",
+          "version": "4.0.0",
+          "width": 820,
+          "height": 449
+        },
+        {
+          "src": "assets/previews/qingyu-4-stars-cae1ad3d6d60.webp",
+          "label": "星空样式",
+          "caption": "进入「外观 → 星空样式」预览星潮。双击圆心可以切回玻璃。",
+          "version": "4.0.0",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "src": "assets/previews/qingyu-4-appearance-b005e36dc314.webp",
+          "label": "外观与动效",
+          "caption": "调整主环材质、星河浓度和动效速度，也可以单独关闭指针流光。",
+          "version": "4.0.0",
+          "width": 1260,
+          "height": 905
+        },
+        {
+          "src": "assets/previews/qingyu-4-draft-8d027b9c14a4.webp",
+          "label": "定制预览",
+          "caption": "核对九宫格的三处改动。点「看原样」可对照，确认后再应用。",
+          "version": "4.0.0",
+          "width": 648,
+          "height": 659
         }
       ],
-      "previewVersion": "0.3.146",
+      "previewVersion": "4.0.0",
       "closedSource": true,
       "releaseSync": "manual",
-      "documentationUrl": "https://github.com/NOXEVYR/qingyu-releases#readme",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v0.3.146-preview"
+      "releaseNotesUrl": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.0"
     }
   ],
   "reviewedAt": "2026-09-27"
