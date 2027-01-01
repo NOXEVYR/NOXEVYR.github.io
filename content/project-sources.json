@@ -2074,5 +2074,24 @@
       "local": "assets/icons/qingyu-27ce5cc6a93c.png",
       "source": "保留现有轻域品牌图标，来源记录见 qingyuR146PublicPreview.icon。"
     }
+  },
+  "qingyu401PublicRelease": {
+    "id": "qingyu",
+    "version": "4.0.1",
+    "channel": "stable",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T13:29:48Z",
+    "repository": "https://github.com/NOXEVYR/qingyu-releases",
+    "release": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.1",
+    "download": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.1/Qingyu-4.0.1-win-x64.zip",
+    "bytes": 73913146,
+    "sha256": "33493778392bf77df5d9d343c3b0b63ad92e14e81fa3fb074c01bc7372bcb02a",
+    "checksum": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.1/Qingyu-4.0.1-win-x64.zip.sha256",
+    "checksumSha256": "a8b77c28145b8aa6133d49ef275e262af4e6cb5db81203d65dd752089e25e80d",
+    "documentation": "https://github.com/NOXEVYR/qingyu-releases/blob/v4.0.1/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md",
+    "documentationCommit": "de71abe9efd03ea6764cf16c818a60dc5fbcc662",
+    "previewVersion": "4.0.0",
+    "capture": "沿用 qingyu400PublicRelease 的五张 4.0.0 历史界面与原图标。此次只修复托盘唤回及异常处理，未重新截图。",
+    "previousRelease": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.0"
   }
 }

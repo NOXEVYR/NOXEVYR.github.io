@@ -130,7 +130,7 @@
       "imageNote": "棱光 0.11.9 · 短波电台海报示例画布，产品原片与封面文案通过两个输入连接到排版工作流，右侧显示海报结果。",
       "downloads": [
         {
-          "label": "Windows x64 · 0.11.9 ZIP",
+          "label": "Windows 0.11.9",
           "url": "https://github.com/NOXEVYR/frameweave/releases/download/v0.11.9/PrismCanvas-v0.11.9-Windows-x64.zip",
           "channel": "stable"
         }
@@ -810,7 +810,7 @@
       ],
       "category": "tools",
       "label": "桌面工作区",
-      "version": "4.0.0",
+      "version": "4.0.1",
       "status": "已发布",
       "symbol": "QY",
       "color": "blue",
@@ -827,24 +827,24 @@
       "requirements": "Windows 10 2004 及以上 x64 或 Windows 11 x64。已包含 .NET 8 桌面运行时。玻璃和星空效果取决于系统、显卡与驱动。",
       "downloads": [
         {
-          "label": "轻域 4.0 · Windows x64",
-          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.0/Qingyu-4.0.0-win-x64.zip",
+          "label": "轻域 4.0.1 · Windows x64",
+          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.1/Qingyu-4.0.1-win-x64.zip",
           "channel": "stable"
         },
         {
           "label": "SHA-256 校验文件",
-          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.0/Qingyu-4.0.0-win-x64.zip.sha256",
+          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.1/Qingyu-4.0.1-win-x64.zip.sha256",
           "channel": "checksum"
         }
       ],
-      "downloadNote": "4.0 正式版，ZIP 约 70.5 MiB。完整解压到新文件夹，双击「轻域星渊.exe」。程序未签名，下载后可核对 SHA-256。",
+      "downloadNote": "4.0.1 修复了轻域驻留托盘后再次打开可能退出的问题。ZIP 约 70.5 MiB，完整解压后双击「轻域星渊.exe」。程序未签名，建议核对 SHA-256。",
       "introductionUrl": "projects/qingyu.html",
       "date": "2027-01-01",
-      "update": "轻域 4.0 正式发布。用主环呼出常用工具，按名称或拼音搜文件，把打开的窗口编成组。",
+      "update": "修复从托盘唤回主环时可能出现的异常退出。连续双击时，等待中的唤醒请求会合并。",
       "introduction": {
         "eyebrow": "Windows · 个人桌面工作区",
         "capabilitiesTitle": "从找到文件到切换工作",
-        "previewNote": "画面来自轻域 4.0 在隔离桌面中的自有界面图层，使用自绘背景和示例文件。角落的 CPU、内存显示整机状态。",
+        "previewNote": "以下是 4.0.0 的历史界面，4.0.1 沿用这套外观。截图来自隔离桌面的应用图层，使用自绘背景和示例文件。角落的 CPU、内存显示整机状态。",
         "sections": [
           {
             "title": "输入名字的一部分",
@@ -852,7 +852,7 @@
           },
           {
             "title": "让窗口一起行动",
-            "body": "按 Ctrl + G 选中已打开的文件夹、编辑器和预览窗口，确认后就能一起移动、收起或还原。按 Alt + G 管理分组或解绑。"
+            "body": "按 Alt + G 打开窗口组，点「桌面选窗」或按 Ctrl + G。选中已打开的窗口并绑定后，就能一起拖动、最小化或还原。"
           },
           {
             "title": "把常用操作放到手边",
@@ -862,8 +862,8 @@
         "notes": [
           "右键托盘图标可查看实际快捷键。遇到占用时轻域会尝试备用组合，也可在「更多设置」里修改。",
           "文件名索引会逐步建立。受限目录、尚未完成索引或已拔出的磁盘可能没有结果。",
-          "升级前保存编辑，再退出旧程序。同系列设置和绑定会保留。请单独保留旧目录和数据备份，R146 预览版仍可从发布说明中找到。",
-          "已在单台 Windows 电脑完成解压和交互回归。跨电脑、多屏混合缩放和中文输入法组合还需进一步验证。"
+          "升级前保存编辑并从托盘退出旧版。解压到新目录后，检查桌面快捷方式和开机自启是否已指向新版。原有设置和绑定会沿用，建议保留旧目录和数据备份。",
+          "已在一台 Windows 电脑上验证快捷方式唤回、收起和焦点归还。跨电脑、多屏混合缩放和中文输入法组合仍需进一步验证。"
         ]
       },
       "screenshots": [
@@ -911,7 +911,8 @@
       "previewVersion": "4.0.0",
       "closedSource": true,
       "releaseSync": "manual",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.0"
+      "releaseNotesUrl": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.1",
+      "documentationUrl": "https://github.com/NOXEVYR/qingyu-releases/blob/v4.0.1/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md"
     }
   ],
   "reviewedAt": "2026-09-27"
