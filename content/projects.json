@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "projects": [
     {
       "id": "yingxu",
@@ -723,74 +723,74 @@
       ],
       "category": "tools",
       "label": "AI 协作",
-      "version": "0.16.0",
+      "version": "0.16.1",
       "status": "候选版",
       "symbol": "ZQ",
       "color": "violet",
       "icon": "assets/icons/zhiqun-5a40c3a7643e.png",
-      "description": "在群里说一次目标，让管理员安排起草、独立强评和汇总。原答、收件状态和型号依据都能逐步核对。",
-      "details": "让 Codex 写初稿，交给 Antigravity 独立找错，再由管理员汇总。遇到只回了一半的稿子，智群会标出收件异常，暂停依赖它的后续步骤。",
+      "description": "在已接入的 AI 里派单，智群按需在托盘启动。发单工具退出后，任务继续执行，原答可按原编号取回。",
+      "details": "在 Codex 或 Antigravity 对话里把任务交给智群，无需先打开聊天窗口。发起方可以短等回复，也可以稍后按原编号取回原答和回执。",
       "features": [
-        "管理员分工与独立强评",
-        "按任务核验 Antigravity 额度",
-        "标出不完整回复和型号依据",
+        "托盘按需启动，后台接单",
+        "按原编号取回回复与中断记录",
+        "管理员分工、独立强评和汇总",
         "个人 Muse 整批领取、逐题收回"
       ],
       "platform": "Windows",
-      "requirements": "Windows x64 和 Microsoft Edge WebView2 Runtime。管理员需已登录的 Codex 命令行，独立强评需另一条合格通道。各成员使用自己的账号、网络和额度。",
+      "requirements": "Windows x64 和 Microsoft Edge WebView2 Runtime。自动启动需要同一用户、会话和权限级别下的资源管理器桌面，以及已接入的本机 MCP 工具。成员需有可用的登录、网络和额度。",
       "downloads": [
         {
-          "label": "Windows x64 · 0.16.0 候选版 ZIP",
-          "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.16.0-preview/Zhiqun-0.16.0-Windows-x64.zip",
+          "label": "Windows x64 · 0.16.1 候选版 ZIP",
+          "url": "https://github.com/NOXEVYR/zhiqun-releases/releases/download/v0.16.1-preview/Zhiqun-0.16.1-Windows-x64.zip",
           "channel": "preview"
         }
       ],
-      "downloadNote": "便携包约 28.4 MiB，未做代码签名。请先备份记录和设置，退出旧版后完整解压。双击 AgentRoom.exe 启动，保留同目录的本机接口 ZhiqunAI.exe。",
+      "downloadNote": "便携包约 28.5 MiB，未做代码签名。先备份记录和设置，退出旧版后完整解压。首次打开 AgentRoom.exe，保留同目录的 ZhiqunAI.exe 和 SHA256SUMS.txt。升级后请重新连接旧版 MCP。",
       "introductionUrl": "projects/zhiqun.html",
-      "date": "2026-12-31",
-      "update": "新增按任务核验 Antigravity 到期暂停、检查回复完整性和分列型号证据。结果不明时保留原单，不自动重发。",
+      "date": "2027-01-02",
+      "update": "发单时可自动启动智群，任务独立于发单工具继续执行。结果查询断线可重连一次，未知结果不会自动重发。",
       "introduction": {
         "eyebrow": "多 AI 协作 · 本机工作区",
-        "capabilitiesTitle": "从一句话到验收",
-        "previewNote": "智群 0.16.0 的聊天首页和管理员配置。两张截图均来自空白环境，展示提交前的选择，未发送任务。",
+        "capabilitiesTitle": "从派单到收回原答",
+        "previewNote": "智群 0.16.1 的聊天首页和管理员配置。两张截图均在空白环境中截取，展示提交前的选择。",
         "sections": [
           {
-            "title": "安排两位成员交叉审稿",
-            "body": "先在「成员档案」查看各自的能力。打开「管理员」，勾选「必须独立强评」，写清目标与验收要求。两条合格通道分别交稿和评审，连同规划、汇总最多调用四次。"
+            "title": "在当前对话里派单",
+            "body": "首次启用智群的「AI 接口」，把 ZhiqunAI.exe 配成发起方的本机 MCP 工具。以后可以直接说「用智群请 Codex 核对这段文字，只答一次，带回原答」。智群会按需在托盘启动。"
           },
           {
-            "title": "轮到成员时再查额度",
-            "body": "如果 Antigravity 的定时暂停已经到期，智群在派单前核对对应型号的额度组。短期和每周余量都能确认才放行这一步。核验不明时保留暂停，不在后台反复查询。"
+            "title": "让管理员安排交叉审稿",
+            "body": "在群里查看「成员档案」，打开「管理员」，勾选「必须独立强评」。Codex 可负责规划、起草和汇总，Antigravity 独立评审。若 Antigravity 的暂停已到期，智群在派单前核对支持的额度组，不在后台反复查询。"
           },
           {
-            "title": "回到原答核对结论",
-            "body": "智群检查每步的结束标记，疑似截断的片段不会传给下游。回执分列请求型号、客户端记录和服务端回报，缺少依据时标明未验证。文字验收仍需结合事实判断。"
+            "title": "按原编号取回结果",
+            "body": "发起方可短等最多 25 秒，或从同一来源按原编号查询。智群检查结束标记，分列客户端记录和服务端回报，证据不足时显示未验证。如果智群意外退出，再次启动会保留已交付部分，结果未知时不会自动重发。"
           }
         ],
         "notes": [
-          "使用个人 Muse 时，在已授权的专用目录里准备一批文字题，手动发一次领取消息，智群逐题收回。智群不会自行唤醒 Muse。Gemini Windows 仍需手动提交，静默收件需另行配置。",
-          "本机协作入口只在本机开放。交给成员的文字会由相应模型服务处理，请勿提交密钥、客户隐私或未经授权的材料。程序不附带账号或模型额度。",
-          "请先读包内「先读我.md」和 docs/acceptance-0160.md。额度核验只适用于能识别的 Antigravity 命令行及型号组，其他成员仍按各自的暂停规则处理。"
+          "请保持电脑唤醒、Windows 已登录。发单工具可退出，智群需要继续运行。关闭的对话无法接收主动推送。详细步骤见包内 docs/background-0161.md。",
+          "个人 Muse 每批需手动发送一次领取消息，智群逐题收回，不会自行唤醒 Muse。Gemini Windows 仍需手动提交，静默收件需另行配置。",
+          "本机接口只在本机开放。交给成员的文字会由相应模型服务处理，请勿提交密钥、客户隐私或未经授权的材料。程序不附带账号或模型额度。"
         ]
       },
       "closedSource": true,
       "releaseSync": "manual",
       "documentationUrl": "https://github.com/NOXEVYR/zhiqun-releases#readme",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.16.0-preview",
+      "releaseNotesUrl": "https://github.com/NOXEVYR/zhiqun-releases/releases/tag/v0.16.1-preview",
       "screenshots": [
         {
-          "src": "assets/previews/zhiqun-54857307b5fb.png",
+          "src": "assets/previews/zhiqun-fb3593b06261.png",
           "label": "智群聊天首页",
-          "caption": "智群 0.16.0 · 空白对话与任务入口",
-          "version": "0.16.0",
+          "caption": "智群 0.16.1 · 空白对话与任务入口",
+          "version": "0.16.1",
           "width": 1440,
           "height": 900
         },
         {
-          "src": "assets/previews/zhiqun-1d32cb6624f4.png",
+          "src": "assets/previews/zhiqun-37b58c0f0c08.png",
           "label": "管理员与独立强评",
-          "caption": "智群 0.16.0 · 选择 Codex 和 Antigravity，开启「必须独立强评」",
-          "version": "0.16.0",
+          "caption": "智群 0.16.1 · 选择 Codex 和 Antigravity，开启「必须独立强评」",
+          "version": "0.16.1",
           "width": 1440,
           "height": 900
         }
