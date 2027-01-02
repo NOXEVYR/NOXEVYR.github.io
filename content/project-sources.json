@@ -2133,5 +2133,46 @@
     },
     "verification": "Anonymous release download matched the asset digest and all 42 ZIP members. Hidden desktop startup and reopen, stdio tool list, synthetic out-of-order replies and interruption recovery passed. No new live AI calls.",
     "scope": "Public candidate binaries only. Closed source. Manual catalog pin."
+  },
+  "qingyu410PublicRelease": {
+    "id": "qingyu",
+    "version": "4.1.0",
+    "channel": "stable",
+    "date": "2027-01-02",
+    "repository": "https://github.com/NOXEVYR/qingyu-releases",
+    "release": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.1.0",
+    "download": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.1.0/Qingyu-4.1.0-win-x64.zip",
+    "bytes": 74022547,
+    "sha256": "e8d540e6dcabb89e3bf3a373b7c61f71750ff177ff6dd9a60cd5df86bafe2630",
+    "checksum": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.1.0/Qingyu-4.1.0-win-x64.zip.sha256",
+    "checksumSha256": "ed16456fada00fd1d2a38a0ec06df81c6f6244eba6b6d9f809490ea50a3abd5e",
+    "documentation": "https://github.com/NOXEVYR/qingyu-releases/blob/v4.1.0/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md",
+    "documentationCommit": "cc8b648d9d84a57bbdc900210ebad93ecc8c15d9",
+    "previewVersion": "4.1.0",
+    "capture": "两张 4.1 的界面图从隔离目录的应用图层离屏渲染，使用内置通用示例，无损转换为 WebP。保留 qingyu400PublicRelease 的五张历史界面并标注版本。",
+    "previousRelease": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.1",
+    "screenshots": [
+      {
+        "src": "assets/previews/qingyu-410-area-c554f17bcbd8.webp",
+        "label": "排列常用区",
+        "caption": "在「排列与编辑」里选择布局，交换按钮的位置，预览后再应用。",
+        "version": "4.1.0",
+        "width": 1000,
+        "height": 702,
+        "sha256": "c554f17bcbd861e32ab11edbe3cd9cc0c5bc08cd6ffd5567ab212186a05286c0",
+        "source": "https://raw.githubusercontent.com/NOXEVYR/qingyu-releases/cc8b648d9d84a57bbdc900210ebad93ecc8c15d9/images/qingyu-410-area-c554f17bcbd8.webp"
+      },
+      {
+        "src": "assets/previews/qingyu-410-widgets-bb882e0efb6a.webp",
+        "label": "桌面挂件",
+        "caption": "分别调整时钟、专注计时等挂件的显示方式，按需置顶或锁定位置。",
+        "version": "4.1.0",
+        "width": 1260,
+        "height": 905,
+        "sha256": "bb882e0efb6a135fab213d52452f18c61f4d077ba31dc028290a680c4b35e3d2",
+        "source": "https://raw.githubusercontent.com/NOXEVYR/qingyu-releases/cc8b648d9d84a57bbdc900210ebad93ecc8c15d9/images/qingyu-410-widgets-bb882e0efb6a.webp"
+      }
+    ],
+    "publishedAt": "2027-01-02T13:54:26Z"
   }
 }

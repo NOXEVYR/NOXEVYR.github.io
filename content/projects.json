@@ -806,113 +806,132 @@
         "轻域 4.0",
         "星渊",
         "窗口组",
-        "快捷搜索"
+        "快捷搜索",
+        "轻域 4.1",
+        "桌面常用区"
       ],
       "category": "tools",
       "label": "桌面工作区",
-      "version": "4.0.1",
+      "version": "4.1.0",
       "status": "已发布",
       "symbol": "QY",
       "color": "blue",
       "icon": "assets/icons/qingyu-27ce5cc6a93c.png",
-      "description": "在 Windows 桌面一键呼出常用工具，搜文件，把同一项工作的窗口一起收起或还原。",
-      "details": "按 Alt + Q，常用入口、时钟和专注计时在桌面展开。打开素材、切换窗口，或把常用文件放进九宫格。用完再按一次，回到原来的工作窗口。",
+      "description": "把时钟、文件夹和常用工具留在 Windows 桌面。按一下快捷键，搜索文件，或让一组窗口一起收起、还原。",
+      "details": "只想在桌面留一个时钟？把它固定，其他挂件设为跟随。按 Alt + Q 展开主环，打开常用工具，再按一次就能回到手头的工作。",
       "features": [
-        "双击主环圆心，切换原生玻璃与四种星空样式",
-        "Alt + W 搜索应用、文件和文件夹，回车打开，右键选择动作",
+        "六类挂件分别固定、跟随或隐藏，置顶与位置锁定单独控制",
+        "拖动常用区按钮换位，为它绑定文件、程序、窗口组或本机脚本",
+        "Alt + W 搜索应用与文件，回车打开，右键选择动作",
         "Alt + G 管理窗口组，一起拖动、最小化或还原",
-        "右键修改常用入口，或预览自己的 AI 助手生成的定制草案"
+        "双击主环圆心切换玻璃与星空，在外观里选择四种星空样式"
       ],
       "platform": "Windows",
       "requirements": "Windows 10 2004 及以上 x64 或 Windows 11 x64。已包含 .NET 8 桌面运行时。玻璃和星空效果取决于系统、显卡与驱动。",
       "downloads": [
         {
-          "label": "轻域 4.0.1 · Windows x64",
-          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.1/Qingyu-4.0.1-win-x64.zip",
+          "label": "轻域 4.1 · Windows x64",
+          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.1.0/Qingyu-4.1.0-win-x64.zip",
           "channel": "stable"
         },
         {
           "label": "SHA-256 校验文件",
-          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.0.1/Qingyu-4.0.1-win-x64.zip.sha256",
+          "url": "https://github.com/NOXEVYR/qingyu-releases/releases/download/v4.1.0/Qingyu-4.1.0-win-x64.zip.sha256",
           "channel": "checksum"
         }
       ],
-      "downloadNote": "4.0.1 修复了轻域驻留托盘后再次打开可能退出的问题。ZIP 约 70.5 MiB，完整解压后双击「轻域星渊.exe」。程序未签名，建议核对 SHA-256。",
+      "downloadNote": "Windows x64 便携包约 70.6 MiB。程序未签名，建议先核对 SHA-256。完整解压到可写目录，双击「轻域星渊.exe」。",
       "introductionUrl": "projects/qingyu.html",
-      "date": "2027-01-01",
-      "update": "修复从托盘唤回主环时可能出现的异常退出。连续双击时，等待中的唤醒请求会合并。",
+      "date": "2027-01-02",
+      "update": "4.1 新增独立桌面挂件和可排列的常用区。改善显示桌面及切换应用时的层级，让固定挂件留在普通窗口后面。",
       "introduction": {
         "eyebrow": "Windows · 个人桌面工作区",
-        "capabilitiesTitle": "从找到文件到切换工作",
-        "previewNote": "以下是 4.0.0 的历史界面，4.0.1 沿用这套外观。截图来自隔离桌面的应用图层，使用自绘背景和示例文件。角落的 CPU、内存显示整机状态。",
+        "capabilitiesTitle": "哪些留在桌面，哪些随时呼出",
+        "previewNote": "前两张是 4.1 的常用区和挂件设置，取自隔离环境的应用图层，使用通用示例。其余五张为 4.0.0 的历史界面，使用示例背景与文件。CPU 和内存显示整机状态。",
         "sections": [
           {
-            "title": "输入名字的一部分",
-            "body": "按 Alt + W，用简称、拼音或名称中间的字查找应用和文件。回车打开，Ctrl + 回车定位。右键可复制路径或选择本机支持的动作。"
+            "title": "让时钟留在桌面",
+            "body": "右键托盘图标，打开「更多设置 → 桌面挂件」。把时钟设为固定，关闭置顶，拖到合适的位置再锁定。主环收起后，时钟仍在桌面。"
           },
           {
-            "title": "让窗口一起行动",
-            "body": "按 Alt + G 打开窗口组，点「桌面选窗」或按 Ctrl + G。选中已打开的窗口并绑定后，就能一起拖动、最小化或还原。"
+            "title": "排出自己的常用区",
+            "body": "在「预览常用区」里试试横排、双排、环绕或侧栏。拖动按钮换位，右键指定操作。也可以点「复制给 AI」，让自己的助手生成草案。核对预览后再应用，运行命令或脚本时还需确认。"
           },
           {
-            "title": "把常用操作放到手边",
-            "body": "右键九宫格指定文件、文件夹或程序。也可以把截图和需求交给自己的 AI 助手，按包内说明生成草案，在本机预览并确认。"
+            "title": "从搜索切到一组窗口",
+            "body": "按 Alt + W，输入简称、拼音或名称片段，回车打开，Ctrl + 回车定位。按 Alt + G 打开窗口组，用「桌面选窗」绑定同一任务的几个窗口，再拖动或最小化其中一个。"
           }
         ],
         "notes": [
           "右键托盘图标可查看实际快捷键。遇到占用时轻域会尝试备用组合，也可在「更多设置」里修改。",
           "文件名索引会逐步建立。受限目录、尚未完成索引或已拔出的磁盘可能没有结果。",
-          "升级前保存编辑并从托盘退出旧版。解压到新目录后，检查桌面快捷方式和开机自启是否已指向新版。原有设置和绑定会沿用，建议保留旧目录和数据备份。",
-          "已在一台 Windows 电脑上验证快捷方式唤回、收起和焦点归还。跨电脑、多屏混合缩放和中文输入法组合仍需进一步验证。"
+          "升级前保存编辑，从托盘退出旧版，备份程序目录及个人设置。将新版解压到新目录，核对快捷方式和开机项。用过常用区预览版的用户请按使用说明保留原布局与关联文件。",
+          "不同机器的桌面效果受系统、显卡和驱动影响。多屏混合缩放和中文输入法组合仍需更多实机验证。"
         ]
       },
       "screenshots": [
         {
+          "src": "assets/previews/qingyu-410-area-c554f17bcbd8.webp",
+          "label": "排列常用区",
+          "caption": "在「排列与编辑」里选择布局，交换按钮的位置，预览后再应用。",
+          "version": "4.1.0",
+          "width": 1000,
+          "height": 702
+        },
+        {
+          "src": "assets/previews/qingyu-410-widgets-bb882e0efb6a.webp",
+          "label": "桌面挂件",
+          "caption": "分别调整时钟、专注计时等挂件的显示方式，按需置顶或锁定位置。",
+          "version": "4.1.0",
+          "width": 1260,
+          "height": 905
+        },
+        {
           "src": "assets/previews/qingyu-4-ring-9d3dd322a8e0.webp",
-          "label": "玻璃主环",
-          "caption": "按 Alt + Q 呼出主环，常用入口、时钟和专注计时同时出现。",
+          "label": "玻璃主环 · 4.0.0 历史界面",
+          "caption": "4.0.0 历史界面。按 Alt + Q 呼出主环，常用入口、时钟和专注计时同时出现。",
           "version": "4.0.0",
           "width": 1600,
           "height": 900
         },
         {
           "src": "assets/previews/qingyu-4-search-703eba4d659c.webp",
-          "label": "快捷搜索",
-          "caption": "在示例目录中输入「月光」，选中文件夹后可按回车打开，或右键查看动作。",
+          "label": "快捷搜索 · 4.0.0 历史界面",
+          "caption": "4.0.0 历史界面。在示例目录中输入「月光」，选中文件夹后可按回车打开，或右键查看动作。",
           "version": "4.0.0",
           "width": 820,
           "height": 449
         },
         {
           "src": "assets/previews/qingyu-4-stars-cae1ad3d6d60.webp",
-          "label": "星空样式",
-          "caption": "进入「外观 → 星空样式」预览星潮。双击圆心可以切回玻璃。",
+          "label": "星空样式 · 4.0.0 历史界面",
+          "caption": "4.0.0 历史界面。进入「外观 → 星空样式」预览星潮。双击圆心可以切回玻璃。",
           "version": "4.0.0",
           "width": 1600,
           "height": 900
         },
         {
           "src": "assets/previews/qingyu-4-appearance-b005e36dc314.webp",
-          "label": "外观与动效",
-          "caption": "调整主环材质、星河浓度和动效速度，也可以单独关闭指针流光。",
+          "label": "外观与动效 · 4.0.0 历史界面",
+          "caption": "4.0.0 历史界面。调整主环材质、星河浓度和动效速度，也可以单独关闭指针流光。",
           "version": "4.0.0",
           "width": 1260,
           "height": 905
         },
         {
           "src": "assets/previews/qingyu-4-draft-8d027b9c14a4.webp",
-          "label": "定制预览",
-          "caption": "核对九宫格的三处改动。点「看原样」可对照，确认后再应用。",
+          "label": "定制预览 · 4.0.0 历史界面",
+          "caption": "4.0.0 历史界面。核对九宫格的三处改动。点「看原样」可对照，确认后再应用。",
           "version": "4.0.0",
           "width": 648,
           "height": 659
         }
       ],
-      "previewVersion": "4.0.0",
+      "previewVersion": "4.1.0",
       "closedSource": true,
       "releaseSync": "manual",
-      "releaseNotesUrl": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.0.1",
-      "documentationUrl": "https://github.com/NOXEVYR/qingyu-releases/blob/v4.0.1/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md"
+      "releaseNotesUrl": "https://github.com/NOXEVYR/qingyu-releases/releases/tag/v4.1.0",
+      "documentationUrl": "https://github.com/NOXEVYR/qingyu-releases/blob/v4.1.0/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md"
     }
   ],
   "reviewedAt": "2026-09-27"
